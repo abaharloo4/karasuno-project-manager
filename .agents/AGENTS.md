@@ -19,10 +19,11 @@ This file outlines mandatory behaviors and rules for all AI agents working in th
 * After completing any update or change, bump the plugin version (e.g., `karasuno-project-manager.php`, `package.json`).
 * Always build the frontend (`npm run build`) and sync the compiled plugin codebase from `kpm-plugin/karasuno-project-manager` to `C:\wamp64\www\sms\wp-content\plugins\karasuno-project-manager`.
 
-## 5. Automatic Git Commit, Push & Release to GitHub
+## 5. Automatic Git Commit, Push & Release Packaging to GitHub
 * **Repository URL:** `https://github.com/abaharloo4/karasuno-project-manager.git`
-* After completing any update or version bump, you MUST stage source files, create a git commit, push to GitHub `main` branch, and push release tags (e.g. `v2.3.0`).
-* **CRITICAL:** Strictly respect `.gitignore` so no production build artifacts (`assets/dist/`, `vendor/`, `node_modules/`, `*.zip`) are pushed.
+* After completing any update or version bump, you MUST stage source files, create a git commit, push to GitHub `main` branch, tag the version (e.g. `v2.3.0`), and push release tags.
+* **MANDATORY RELEASE PACKAGING:** Whenever creating/pushing a release tag, you MUST automatically build the clean production ZIP package using `scripts/package-release.ps1` (`karasuno-project-manager-vX.Y.Z.zip`) and publish/attach the ZIP file to the official GitHub Release (via `gh release create` or GitHub API / release interface).
+* **CRITICAL:** Strictly respect `.gitignore` so no production build artifacts (`assets/dist/`, `vendor/`, `node_modules/`, `*.zip`) are committed to Git source control.
 
 ---
 
@@ -47,7 +48,8 @@ This file outlines mandatory behaviors and rules for all AI agents working in th
 * بعد از هر آپدیت یا ایجاد تغییرات، حتماً شماره نسخه افزونه (در فایل اصلی `karasuno-project-manager.php` و `package.json`) را ارتقا دهید.
 * بیلد فرانت‌اند (`npm run build`) را اجرا کرده و تمامی فایل‌های نسخه نهایی افزونه را به مسیر `C:\wamp64\www\sms\wp-content\plugins\karasuno-project-manager` همگام‌سازی/انتقال دهید.
 
-## ۵. کامیت خودکار، Push و ریلیز در گیت‌هاب
+## ۵. کامیت خودکار، Push، ساخت تگ و انتشار رسمی فایل ZIP ریلیز در گیت‌هاب
 * **آدرس ریپازیتوری:** `https://github.com/abaharloo4/karasuno-project-manager.git`
-* بعد از هر آپدیت، تغییر کد یا ارتقاء نسخه، موظف هستید فایل‌های سورس را کامیت کرده، به شاخه اصلی (main) گیت‌هاب ارسال کنید (Push) و تگ تودلی نسخه (مانند `v2.3.0`) را ثبت و پاپلیش نمائید.
-* **بسیار مهم:** طبق قانون عدم ارسال فایل‌های پروداکشن، هیچ‌کدام از فایل‌های بیلد (`assets/dist/`, `vendor/`, `node_modules/`, `*.zip`) نباید در گیت کامیت شوند.
+* بعد از هر آپدیت، تغییر کد یا ارتقاء نسخه، موظف هستید فایل‌های سورس را کامیت کرده، به شاخه اصلی (main) گیت‌هاب ارسال کنید (Push) و تگ نسخه (مانند `v2.3.0`) را ثبت و پاپلیش نمائید.
+* **قانون اجباری انتشار فایل زیپ ریلیز:** هربار که تگ نسخه ایجاد می‌شود، ایجنت موظف است پکیج فایل زیپ پروداکشن افزونه (`karasuno-project-manager-vX.Y.Z.zip`) را با اسکریپت `scripts/package-release.ps1` تولید کرده و ریلیز رسمی گیت‌هاب را به همراه فایل زیپ آپلود/منتشر نماید (از طریق `gh release create` یا GitHub API).
+* **بسیار مهم:** طبق قانون عدم ارسال فایل‌های پروداکشن، هیچ‌کدام از فایل‌های بیلد (`assets/dist/`, `vendor/`, `node_modules/`, `*.zip`) نباید در سورس‌کد گیت کامیت شوند.
