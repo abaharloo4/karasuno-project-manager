@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Compiled Production Build Assets
+assets/dist/
+**/dist/
+**/build/
+*.tsbuildinfo
+
+# OS & Logs
+.DS_Store
+*.log

@@ -1,0 +1,352 @@
+# Translation file for Karasuno Project Manager Pro (English)
+# Copyright (C) 2025 Karasuno Team
+# This file is distributed under the same license as the Karasuno Project Manager Pro plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Karasuno Project Manager Pro 1.86\n"
+"Report-Msgid-Bugs-To: https://karasuno.com\n"
+"POT-Creation-Date: 2025-11-12 12:00:00+00:00\n"
+"PO-Revision-Date: 2025-11-12 17:54+0330\n"
+"Last-Translator: Karasuno Team <info@karasuno.com>\n"
+"Language-Team: English\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 2.2\n"
+"X-Domain: karasuno-project-manager-pro\n"
+
+#: app/Http/Controllers/AttachmentController.php:29
+msgid "Task attachment has been deleted"
+msgstr "Task attachment has been deleted"
+
+#: app/Http/Controllers/AttachmentController.php:44
+msgid "Task attachment has been updated"
+msgstr "Task attachment has been updated"
+
+#: app/Http/Controllers/AttachmentController.php:73
+msgid "Attachment has been added to task"
+msgstr "Attachment has been added to task"
+
+#: app/Http/Controllers/AttachmentController.php:98
+msgid "Task attachment has been added"
+msgstr "Task attachment has been added"
+
+#: app/Http/Controllers/BoardUserController.php:58
+msgid "Selected users has been added as admin"
+msgstr "Selected users has been added as admin"
+
+#: app/Http/Controllers/BoardUserController.php:90
+msgid "Selected user has been deleted from admin access. Please check individual board accesses."
+msgstr "Selected user has been deleted from admin access. Please check individual board accesses."
+
+#: app/Http/Controllers/BoardUserController.php:113
+msgid "Selected user has been added to selected boards"
+msgstr "Selected user has been added to selected boards"
+
+#: app/Http/Controllers/BoardUserController.php:144
+msgid "Selected users has been added to selected boards"
+msgstr "Selected users has been added to selected boards"
+
+#: app/Http/Controllers/BoardUserController.php:192
+msgid "User roles has been synced successfully."
+msgstr "User roles has been synced successfully."
+
+#: app/Http/Controllers/BoardUserController.php:217
+msgid "User has been removed from all boards."
+msgstr "User has been removed from all boards."
+
+#: app/Http/Controllers/BoardUserController.php:226
+#: app/Http/Controllers/BoardUserController.php:239
+#: app/Http/Controllers/BoardUserController.php:251
+#: app/Http/Controllers/BoardUserController.php:264
+msgid "Role updated successfully"
+msgstr "Role updated successfully"
+
+#: app/Http/Controllers/CsvController.php:32
+msgid "The file must be a valid CSV."
+msgstr "The file must be a valid CSV."
+
+#: app/Http/Controllers/CsvController.php:57
+msgid "Looks like your csv has same name header multiple times. Please fix your csv first and remove any duplicate header column"
+msgstr "Looks like your csv has same name header multiple times. Please fix your csv first and remove any duplicate header column"
+
+#: app/Http/Controllers/CsvController.php:182
+msgid "No valid rows found to import. Please check your csv and try again."
+msgstr "No valid rows found to import. Please check your csv and try again."
+
+#: app/Http/Controllers/CsvController.php:187
+msgid "Board has been imported successfully!"
+msgstr "Board has been imported successfully!"
+
+#: app/Http/Controllers/CsvController.php:223
+msgid "Board has been imported successfully"
+msgstr "Board has been imported successfully"
+
+#: app/Http/Controllers/CustomFieldController.php:35
+msgid "Custom Field with that title and type already exists"
+msgstr "Custom Field with that title and type already exists"
+
+#: app/Http/Controllers/CustomFieldController.php:41
+msgid "Custom field has been successfully created"
+msgstr "Custom field has been successfully created"
+
+#: app/Http/Controllers/CustomFieldController.php:57
+msgid "Custom field has been updated successfully"
+msgstr "Custom field has been updated successfully"
+
+#: app/Http/Controllers/CustomFieldController.php:67
+msgid "Custom field has been deleted successfully"
+msgstr "Custom field has been deleted successfully"
+
+#: app/Http/Controllers/CustomFieldController.php:109
+msgid "Custom field position has been updated successfully"
+msgstr "Custom field position has been updated successfully"
+
+#: app/Http/Controllers/FolderController.php:28
+msgid "Folder has been created"
+msgstr "Folder has been created"
+
+#: app/Http/Controllers/FolderController.php:72
+msgid "Added to folder successfully!"
+msgstr "Added to folder successfully!"
+
+#: app/Http/Controllers/FolderController.php:86
+msgid "Removed from folder successfully!"
+msgstr "Removed from folder successfully!"
+
+#: app/Http/Controllers/FolderController.php:95
+msgid "Folder updated successfully"
+msgstr "Folder updated successfully"
+
+#: app/Http/Controllers/FolderController.php:105
+msgid "Folder deleted successfully."
+msgstr "Folder deleted successfully."
+
+#: app/Http/Controllers/ImportController.php:66
+msgid "Invalid JSON."
+msgstr "Invalid JSON."
+
+#: app/Http/Controllers/ImportController.php:75
+msgid "Processed and Imported successfully"
+msgstr "Processed and Imported successfully"
+
+#: app/Http/Controllers/LicenseController.php:39
+msgid "Your license key has been successfully updated"
+msgstr "Your license key has been successfully updated"
+
+#: app/Http/Controllers/LicenseController.php:57
+msgid "Your license key has been successfully deactivated"
+msgstr "Your license key has been successfully deactivated"
+
+#: app/Http/Controllers/ProAdminController.php:135
+msgid "Storage settings has been updated successfully"
+msgstr "Storage settings has been updated successfully"
+
+#: app/Http/Controllers/ProBoardController.php:50
+#, php-format
+msgid "%s board has been created"
+msgstr "%s board has been created"
+
+#: app/Http/Controllers/ProBoardController.php:77
+msgid "You do not have permission to invite users to this board."
+msgstr "You do not have permission to invite users to this board."
+
+#: app/Http/Controllers/ProBoardController.php:87
+msgid "Already a wordpress member"
+msgstr "Already a wordpress member"
+
+#: app/Http/Controllers/ProBoardController.php:92
+msgid "Invitation sent successfully!"
+msgstr "Invitation sent successfully!"
+
+#: app/Http/Controllers/ProBoardController.php:122
+msgid "Invitation deleted successfully!"
+msgstr "Invitation deleted successfully!"
+
+#: app/Http/Controllers/ProBoardController.php:138
+#: app/Http/Controllers/ProBoardController.php:251
+msgid "Stage updated successfully"
+msgstr "Stage updated successfully"
+
+#: app/Http/Controllers/ProBoardController.php:228
+msgid "Task has been successfully created"
+msgstr "Task has been successfully created"
+
+#: app/Http/Controllers/ProTaskController.php:62
+msgid "Repeat task created successfully"
+msgstr "Repeat task created successfully"
+
+#: app/Http/Controllers/ProTaskController.php:71
+msgid "Repeat task update successfully"
+msgstr "Repeat task update successfully"
+
+#: app/Http/Controllers/ProTaskController.php:107
+msgid "Task repeat stopped successfully"
+msgstr "Task repeat stopped successfully"
+
+#: app/Http/Controllers/SubtaskController.php:48
+msgid "Uncategorized"
+msgstr "Uncategorized"
+
+#: app/Http/Controllers/SubtaskController.php:59
+#: app/Http/Controllers/SubtaskController.php:68
+msgid "Subtask Group 1"
+msgstr "Subtask Group 1"
+
+#: app/Http/Controllers/SubtaskController.php:101
+msgid "New Subtask group has been added"
+msgstr "New Subtask group has been added"
+
+#: app/Http/Controllers/SubtaskController.php:120
+msgid "Subtask group title has been added"
+msgstr "Subtask group title has been added"
+
+#: app/Http/Controllers/SubtaskController.php:135
+msgid "Subtask group has been deleted"
+msgstr "Subtask group has been deleted"
+
+#: app/Http/Controllers/SubtaskController.php:156
+msgid "Subtask has been added"
+msgstr "Subtask has been added"
+
+#: app/Http/Controllers/SubtaskController.php:184
+msgid "Task has been deleted"
+msgstr "Task has been deleted"
+
+#: app/Http/Controllers/SubtaskController.php:231
+msgid "Subtask has been moved"
+msgstr "Subtask has been moved"
+
+#: app/Http/Controllers/SubtaskController.php:284
+msgid "Task has been converted to subtask"
+msgstr "Task has been converted to subtask"
+
+#: app/Http/Controllers/SubtaskController.php:299
+msgid "Subtask has been cloned successfully"
+msgstr "Subtask has been cloned successfully"
+
+#: app/Modules/TimeTracking/Controllers/TimeTrackController.php:31
+msgid "Estimated time has been updated"
+msgstr "Estimated time has been updated"
+
+#: app/Modules/TimeTracking/Controllers/TimeTrackController.php:44
+msgid "Time track not found"
+msgstr "Time track not found"
+
+#: app/Modules/TimeTracking/Controllers/TimeTrackController.php:52
+msgid "Selected time track has been deleted"
+msgstr "Selected time track has been deleted"
+
+#: app/Modules/TimeTracking/Controllers/TimeTrackController.php:82
+msgid "Please provide valid hours and minutes"
+msgstr "Please provide valid hours and minutes"
+
+#: app/Modules/TimeTracking/Controllers/TimeTrackController.php:104
+msgid "You have successfully submitted your working time"
+msgstr "You have successfully submitted your working time"
+
+#: app/Modules/TimeTracking/Controllers/TimeTrackController.php:140
+msgid "Selected Time-track has been updated"
+msgstr "Selected Time-track has been updated"
+
+#: app/Services/AttachmentService.php:18
+msgid "Task doesn't exist"
+msgstr "Task doesn't exist"
+
+#: app/Services/HelperInstaller.php:81 app/Services/HelperInstaller.php:82
+msgid "Karasuno Project Manager"
+msgstr "Karasuno Project Manager"
+
+#: app/Services/HelperInstaller.php:93
+msgid "Install Karasuno Project Manager Core Plugin"
+msgstr "Install Karasuno Project Manager Core Plugin"
+
+#: app/Services/HelperInstaller.php:95
+msgid "Install FluentCRM & Core Plugin"
+msgstr "Install FluentCRM & Core Plugin"
+
+#: app/Services/HelperInstaller.php:111
+msgid "Welcome to Karasuno Project Manager"
+msgstr "Welcome to Karasuno Project Manager"
+
+#: app/Services/HelperInstaller.php:112
+msgid "Thank you for installing Karasuno Project Manager Pro Plugin. Karasuno Project Manager requires base plugin & FluentCRM to get you started."
+msgstr "Thank you for installing Karasuno Project Manager Pro Plugin. Karasuno Project Manager requires base plugin & FluentCRM to get you started."
+
+#: app/Services/PluginManager/LicenseManager.php:341
+msgid "Click Here to purchase another license"
+msgstr "Click Here to purchase another license"
+
+#: app/Services/PluginManager/Updater.php:316
+msgid "You do not have permission to install plugin updates"
+msgstr "You do not have permission to install plugin updates"
+
+#: app/Services/PluginManager/Updater.php:316
+msgid "Error"
+msgstr "Error"
+
+#: app/Services/RemoteUrlParser.php:69 app/Services/RemoteUrlParser.php:87
+msgid "Invalid URL"
+msgstr "Invalid URL"
+
+#: app/Services/RemoteUrlParser.php:128
+msgid "URL not found. Response returned a non-200 status code for this URL."
+msgstr "URL not found. Response returned a non-200 status code for this URL."
+
+#: app/Services/RemoteUrlParser.php:138
+msgid "Unable to retrieve body from response at this URL."
+msgstr "Unable to retrieve body from response at this URL."
+
+#: app/Views/register_member_form.php:108
+msgid "Quick Registration Form"
+msgstr "Quick Registration Form"
+
+#: app/Views/register_member_form.php:118
+msgid "Email"
+msgstr "Email"
+
+#: app/Views/register_member_form.php:123
+msgid "First Name"
+msgstr "First Name"
+
+#: app/Views/register_member_form.php:128
+msgid "Last Name"
+msgstr "Last Name"
+
+#: app/Views/register_member_form.php:133
+msgid "Password"
+msgstr "Password"
+
+#: app/Views/register_member_form.php:137
+msgid "Submit"
+msgstr "Submit"
+
+#: app/Services/PluginManager/LicenseManager.php:42
+msgid "Docs"
+msgstr "Docs"
+
+#: app/Services/PluginManager/LicenseManager.php:43
+msgid "Help & Support"
+msgstr "Help & Support"
+
+#: app/Services/PluginManager/LicenseManager.php:44
+msgid "Check Update"
+msgstr "Check Update"
+
+#: app/Services/PluginManager/LicenseManager.php:42
+msgid "View FluentCRM documentation"
+msgstr "View FluentCRM documentation"
+
+#: app/Services/PluginManager/LicenseManager.php:43
+msgid "Visit Support"
+msgstr "Visit Support"
+
+#: app/Services/PluginManager/LicenseManager.php:343
+msgid "The given license key is not valid. Please verify that your license is correct. You may login to %s and get your valid license key for your purchase."
+msgstr "The given license key is not valid. Please verify that your license is correct. You may login to %s and get your valid license key for your purchase."
+
+#: karasuno-project-manager-pro.php:38
+msgid "Karasuno Project Manager Pro requires Karasuno Project Manager to be installed and activated."
+msgstr "Karasuno Project Manager Pro requires Karasuno Project Manager to be installed and activated."

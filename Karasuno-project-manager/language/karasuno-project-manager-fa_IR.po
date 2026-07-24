@@ -1,0 +1,1522 @@
+# Translation file for Karasuno Project Manager (Persian/Farsi)
+# Copyright (C) 2025 Karasuno Team
+# This file is distributed under the same license as the Karasuno Project Manager plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Karasuno Project Manager 1.0.0\n"
+"Report-Msgid-Bugs-To: https://karasuno.com\n"
+"POT-Creation-Date: 2025-11-11 12:00:00+00:00\n"
+"PO-Revision-Date: 2025-11-12 18:10+0330\n"
+"Last-Translator: Karasuno Team <info@karasuno.com>\n"
+"Language-Team: Persian\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
+"X-Generator: Poedit 2.2\n"
+
+#: app/Http/Controllers/OptionsController.php:900
+#, fuzzy
+msgid "(no title)"
+msgstr "عنوان"
+
+#: app/Services/Helper.php:553
+msgid "1 day before"
+msgstr "1 روز قبل"
+
+#: app/Services/Helper.php:551
+msgid "1 hour before"
+msgstr "1 ساعت قبل"
+
+#: app/Services/Helper.php:555
+msgid "1 week before"
+msgstr "1 هفته قبل"
+
+#: app/Services/Helper.php:554
+msgid "2 days before"
+msgstr "2 روز قبل"
+
+#: app/Services/Helper.php:552
+msgid "2 hours before"
+msgstr "2 ساعت قبل"
+
+#: app/Services/Helper.php:550
+msgid "30 minutes before"
+msgstr "30 دقیقه قبل"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:73
+msgid "A reply has been added to your comment on a task."
+msgstr "پاسخی به نظر شما در یک وظیفه اضافه شد."
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:62
+msgid "About this Board"
+msgstr "درباره این تخته"
+
+#: app/Http/Controllers/OptionsController.php:623
+msgid "Activate Fluent Forms"
+msgstr "فعال‌سازی Fluent Forms"
+
+#: app/Http/Controllers/OptionsController.php:644
+msgid "Activate Fluent SMTP"
+msgstr "فعال‌سازی Fluent SMTP"
+
+#: app/Http/Controllers/OptionsController.php:634
+msgid "Activate Fluent Support"
+msgstr "فعال‌سازی Fluent Support"
+
+#: app/Http/Controllers/OptionsController.php:613
+msgid "Activate FluentCRM"
+msgstr "فعال‌سازی FluentCRM"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:443
+msgid "Activities"
+msgstr "فعالیت‌ها"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:433
+msgid "All"
+msgstr "همه"
+
+#: app/Models/Task.php:718
+msgid "An array of label IDs or titles. Example: [1, \\\"feature\\\", 44]"
+msgstr "یک آرایه از شناسه‌ها یا عناوین برچسب. مثال: [1, \\\"ویژگی\\\", 44]"
+
+#: app/Models/Task.php:724
+msgid "An array of WP User IDs. Example: [1,2,44]"
+msgstr "یک آرایه از شناسه‌های کاربر وردپرس. مثال: [1,2,44]"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:154
+msgid "Archive Board"
+msgstr "بایگانی تخته"
+
+#: app/Models/Task.php:618
+msgid "Archive Date"
+msgstr "تاریخ بایگانی"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:111
+msgid "Archived Items"
+msgstr "آیتم‌های بایگانی شده"
+
+#: app/Http/Controllers/TaskController.php:701
+msgid "Assigned"
+msgstr "اختصاص داده شده"
+
+#: app/Models/Task.php:721
+msgid "Assignees"
+msgstr "اختصاص‌یافتگان"
+
+#: app/Models/Task.php:706
+msgid "Associated CRM Contact First Name. Example: \\\"John\\\""
+msgstr "نام مخاطب CRM مرتبط. مثال: \\\"علی\\\""
+
+#: app/Models/Task.php:712
+msgid "Associated CRM Contact Last Name"
+msgstr "نام خانوادگی مخاطب CRM مرتبط"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:125
+msgid "Associated CRM Contacts"
+msgstr "مخاطبین CRM مرتبط"
+
+#: app/Http/Controllers/BoardController.php:890
+msgid "Associated Crm Member has been updated"
+msgstr "عضو CRM مرتبط به‌روزرسانی شد"
+
+#: app/Http/Controllers/TaskController.php:793
+msgid "At least one tab must be visible"
+msgstr "حداقل یک تب باید قابل مشاهده باشد"
+
+#: app/Http/Controllers/CommentController.php:292
+msgid "attachment has been added"
+msgstr "پیوست اضافه شد"
+
+#: app/Http/Controllers/BoardController.php:810
+#: app/Http/Controllers/BoardController.php:1144
+msgid "Background updated successfully"
+msgstr "پس‌زمینه با موفقیت به‌روزرسانی شد"
+
+#: app/Models/Task.php:620
+msgid "Board"
+msgstr "تخته"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:69
+msgid "Board Activity"
+msgstr "فعالیت تخته"
+
+#: app/Services/TaskService.php:34
+msgid "Board doesn't exists"
+msgstr "تخته وجود ندارد"
+
+#: app/Http/Controllers/BoardController.php:1058
+msgid "Board has been archived successfully!"
+msgstr "تخته با موفقیت بایگانی شد!"
+
+#: app/Http/Controllers/BoardController.php:305
+msgid "Board has been created"
+msgstr "تخته با موفقیت ایجاد شد"
+
+#: app/Http/Controllers/BoardController.php:361
+msgid "Board has been created successfully"
+msgstr "تخته با موفقیت ایجاد شد"
+
+#: app/Http/Controllers/BoardController.php:522
+msgid "Board has been deleted"
+msgstr "تخته حذف شد"
+
+#: app/Http/Controllers/BoardController.php:1072
+msgid "Board has been restored successfully!"
+msgstr "تخته با موفقیت بازگردانی شد!"
+
+#: app/Http/Controllers/BoardController.php:450
+#: app/Http/Controllers/BoardController.php:1046
+msgid "Board has been updated"
+msgstr "تخته به‌روزرسانی شد"
+
+#: app/Http/Controllers/TaskController.php:162
+msgid "Board id is not valid"
+msgstr "شناسه تخته معتبر نیست"
+
+#: app/Http/Controllers/BoardController.php:805
+msgid "Board id is required"
+msgstr "شناسه تخته الزامی است"
+
+#: app/Http/Controllers/BoardController.php:1173
+msgid "Board is not pinned"
+msgstr "تخته پین نشده است"
+
+#: app/Http/Controllers/BoardController.php:1178
+msgid "Board is removed from pinned boards"
+msgstr "تخته از تخته‌های پین شده حذف شد"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:90
+msgid "Board Labels"
+msgstr "برچسب‌های تخته"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:104
+msgid "Board Members"
+msgstr "اعضای تخته"
+
+#: app/Http/Controllers/NotificationController.php:84
+msgid "Board notification settings have been updated"
+msgstr "تنظیمات اعلان تخته به‌روزرسانی شد"
+
+#: app/Http/Controllers/StageController.php:79
+msgid "Board stage has been updated"
+msgstr "مرحله تخته به‌روزرسانی شد"
+
+#: app/Models/Task.php:611
+msgid "Board Title"
+msgstr "عنوان تخته"
+
+#: app/Views/emails/subtask-reminder.php:62
+msgid "Board:"
+msgstr "تخته:"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:108
+#: app/Hooks/Handlers/AdminMenuHandler.php:109
+#: app/Hooks/Handlers/AdminMenuHandler.php:191
+msgid "Boards"
+msgstr "تخته‌ها"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:76
+msgid "Change Background"
+msgstr "تغییر پس‌زمینه"
+
+#: app/Http/Controllers/OptionsController.php:624
+#: app/Http/Controllers/CommentController.php:133
+msgid "Comment has been added"
+msgstr "نظر اضافه شد"
+
+#: app/Http/Controllers/CommentController.php:193
+msgid "Comment has been deleted"
+msgstr "نظر حذف شد"
+
+#: app/Http/Controllers/CommentController.php:180
+msgid "Comment has been updated"
+msgstr "نظر به‌روزرسانی شد"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:57
+#, php-format
+msgid "commented on %1$s on %2$s board."
+msgstr "در %1$s در تخته %2$s نظر داد."
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:438
+msgid "Comments"
+msgstr "نظرات"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:226
+msgid "Community"
+msgstr "انجمن"
+
+#: app/Http/Controllers/TaskController.php:725 app/Services/TransStrings.php:98
+msgid "Completed"
+msgstr "تکمیل شده"
+
+#: app/Models/Task.php:624
+msgid "Completion"
+msgstr "تکمیل"
+
+#: app/Http/Controllers/TaskController.php:820
+msgid "Configuration saved successfully"
+msgstr "پیکربندی با موفقیت ذخیره شد"
+
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedBoardTrigger.php:59
+msgid "Contact added to any of the selected boards"
+msgstr "مخاطب به هر یک از تخته‌های انتخاب شده اضافه شد"
+
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedBoardTrigger.php:26
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedBoardTrigger.php:43
+msgid "Contact Added to Board"
+msgstr "مخاطب به تخته اضافه شد"
+
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedTaskTrigger.php:27
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedTaskTrigger.php:44
+msgid "Contact Added to Task"
+msgstr "مخاطب به وظیفه اضافه شد"
+
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedTaskTrigger.php:60
+msgid "Contact added to task in any of the selected boards"
+msgstr "مخاطب به وظیفه در هر یک از تخته‌های انتخاب شده اضافه شد"
+
+#: app/Models/Task.php:703
+msgid "Contact First Name"
+msgstr "نام مخاطب"
+
+#: app/Models/Task.php:709
+msgid "Contact Last Name"
+msgstr "نام خانوادگی مخاطب"
+
+#: app/Http/Controllers/OptionsController.php:625
+msgid "Create forms and accept payments"
+msgstr "ایجاد فرم و پذیرش پرداخت"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:58
+msgid "Create from stratch"
+msgstr "ایجاد از ابتدا"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:62
+msgid "Create from template"
+msgstr "ایجاد از قالب"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:26
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:40
+msgid "Create Task"
+msgstr "ایجاد وظیفه"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:27
+msgid "Create Task to the selected Board"
+msgstr "ایجاد وظیفه در تخته انتخاب شده"
+
+#: app/Models/Task.php:697
+msgid "CRM Contact Email"
+msgstr "ایمیل مخاطب CRM"
+
+#: app/Models/Task.php:691
+msgid "CRM Contact Id"
+msgstr "شناسه مخاطب CRM"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:97
+msgid "Custom Fields"
+msgstr "فیلدهای سفارشی"
+
+#: app/Http/Controllers/OptionsController.php:636
+msgid "Customer support ticketing"
+msgstr "تیکتینگ پشتیبانی مشتری"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:99
+#: app/Hooks/Handlers/AdminMenuHandler.php:100
+#: app/Hooks/Handlers/AdminMenuHandler.php:186
+msgid "Dashboard"
+msgstr "داشبورد"
+
+#: app/Http/Controllers/TaskController.php:326
+msgid "Dates have been updated"
+msgstr "تاریخ‌ها به‌روزرسانی شدند"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:161
+msgid "Delete Board"
+msgstr "حذف تخته"
+
+#: app/Models/Task.php:614 app/Models/Task.php:655
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:120
+msgid "Description"
+msgstr "توضیحات"
+
+#: app/Models/Task.php:658
+msgid "Description of the task"
+msgstr "توضیحات وظیفه"
+
+#: app/Views/emails/subtask-reminder.php:80
+msgid "Description:"
+msgstr "توضیحات:"
+
+#: app/Models/Task.php:616 app/Models/Task.php:667
+#: app/Hooks/Handlers/FluentCrmIntegration.php:170
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:106
+msgid "Due Date"
+msgstr "تاریخ سررسید"
+
+#: app/Views/emails/subtask-reminder.php:73
+msgid "Due Date:"
+msgstr "تاریخ سررسید:"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:132
+msgid "Duplicate Board"
+msgstr "تکثیر تخته"
+
+#: app/Http/Controllers/OptionsController.php:615
+msgid "Email marketing automation"
+msgstr "خودکارسازی بازاریابی ایمیلی"
+
+#: app/Services/Intergrations/FluentFormIntegration/Bootstrap.php:449
+msgid "Error when submitting data to Karasuno Project Manager server."
+msgstr "خطا در ارسال داده به سرور Karasuno Project Manager."
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:146
+#: app/Services/TransStrings.php:708
+msgid "Export"
+msgstr "خروجی"
+
+#: app/Views/notification.php:188 app/Services/UploadService.php:23
+msgid "File upload failed"
+msgstr "آپلود فایل ناموفق بود"
+
+#: app/Hooks/Handlers/FluentCrmIntegration.php:18
+#: app/Hooks/Handlers/AdminMenuHandler.php:28
+#: app/Hooks/Handlers/AdminMenuHandler.php:48
+#: app/Hooks/Handlers/AdminMenuHandler.php:49
+#: app/Hooks/Handlers/AdminMenuHandler.php:78
+#: app/Hooks/Handlers/AdminMenuHandler.php:79
+#: app/Hooks/Handlers/AdminMenuHandler.php:88
+#: app/Hooks/Handlers/AdminMenuHandler.php:89
+msgid "Karasuno Project Manager"
+msgstr "مدیر پروژه کاراسونو"
+
+msgid "Karasuno Project Manager - Project Management Tool"
+msgstr "مدیر پروژه کاراسونو - ابزار مدیریت پروژه"
+
+#: app/Http/Controllers/OptionsController.php:295
+msgid "Karasuno Project Manager admin added"
+msgstr "مدیر Karasuno Project Manager اضافه شد"
+
+#: app/Services/Intergrations/FluentFormIntegration/Bootstrap.php:446
+#: app/Http/Controllers/OptionsController.php:618
+msgid "Fluent Forms"
+msgstr "فرم‌های Fluent"
+
+#: app/Services/InstallService.php:25
+#: app/Http/Controllers/OptionsController.php:731
+msgid "Fluent Plugin"
+msgstr "افزونه Fluent"
+
+#: app/Http/Controllers/OptionsController.php:639
+msgid "Fluent SMTP"
+msgstr "Fluent SMTP"
+
+#: app/Http/Controllers/OptionsController.php:628
+msgid "Fluent Support"
+msgstr "پشتیبانی Fluent"
+
+#: app/Hooks/Handlers/FluentCrmIntegration.php:16
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:25
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:26
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedBoardTrigger.php:25
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedTaskTrigger.php:26
+msgid "Karasuno Project Manager"
+msgstr "کاراسونو"
+
+#: app/Http/Controllers/OptionsController.php:608
+msgid "FluentCRM"
+msgstr "FluentCRM"
+
+#: app/Http/Controllers/OptionsController.php:614
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:57
+msgid "From stage"
+msgstr "از مرحله"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:235
+msgid "Frontend Portal"
+msgstr "پورتال فرانت‌اند"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:217
+msgid "Get Pro"
+msgstr "دریافت نسخه حرفه‌ای"
+
+#: app/Views/emails/daily.php:9
+msgid "Good Morning"
+msgstr "صبح بخیر"
+
+#: app/Hooks/Handlers/NotificationHandler.php:150
+msgid "has added you as an assignee."
+msgstr "شما را به عنوان اختصاص‌یافته اضافه کرده است."
+
+#: app/Hooks/Handlers/ScheduleHandler.php:442
+#, php-format
+msgid "has archived %1$s task of board %2$s"
+msgstr "%1$s وظیفه از تخته %2$s را بایگانی کرده است"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:218
+#: app/Hooks/Handlers/ScheduleHandler.php:195
+#, php-format
+msgid "has assigned you to task %1$s on %2$s board."
+msgstr "شما را به وظیفه %1$s در تخته %2$s اختصاص داده است."
+
+#: app/Hooks/Handlers/ScheduleHandler.php:341
+#, php-format
+msgid "has moved %1$s task to <strong>%2$s</strong> stage of board %3$s"
+msgstr "وظیفه %1$s را به مرحله <strong>%2$s</strong> تخته %3$s منتقل کرده است"
+
+#: app/Hooks/Handlers/NotificationHandler.php:160
+msgid "has removed you as an assignee."
+msgstr "شما را به عنوان اختصاص‌یافته حذف کرده است."
+
+#: app/Hooks/Handlers/ScheduleHandler.php:294
+#: app/Hooks/Handlers/ScheduleHandler.php:271
+#, php-format
+msgid "has removed you from task %1$s on the board %2$s"
+msgstr "شما را از وظیفه %1$s در تخته %2$s حذف کرده است"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:392
+#: app/Views/emails/subtask-reminder.php:37
+#, php-format
+msgid "Hey %s,"
+msgstr "سلام %s،"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:453
+msgid "High"
+msgstr "بالا"
+
+msgid "https://karasunoprojectmanager.com"
+msgstr "https://karasuno.com"
+
+#: app/Http/Controllers/TaskController.php:608
+#: app/Http/Controllers/TaskController.php:666
+msgid "Image has been uploaded"
+msgstr "تصویر آپلود شد"
+
+#: app/Http/Controllers/BoardController.php:1014
+msgid "Import successfully"
+msgstr "واردات با موفقیت انجام شد"
+
+#: app/Http/Controllers/OptionsController.php:623
+msgid "Install Fluent Forms"
+msgstr "نصب Fluent Forms"
+
+#: app/Http/Controllers/OptionsController.php:644
+msgid "Install Fluent SMTP"
+msgstr "نصب Fluent SMTP"
+
+#: app/Http/Controllers/OptionsController.php:634
+msgid "Install Fluent Support"
+msgstr "نصب Fluent Support"
+
+#: app/Http/Controllers/OptionsController.php:613
+msgid "Install FluentCRM"
+msgstr "نصب FluentCRM"
+
+#: app/Http/Controllers/TaskController.php:501
+msgid "Invalid Board"
+msgstr "تخته نامعتبر"
+
+#: app/Http/Controllers/TaskController.php:799
+msgid "Invalid data format"
+msgstr "فرمت داده نامعتبر"
+
+#: app/Http/Controllers/OptionsController.php:726
+msgid "Invalid plugin"
+msgstr "افزونه نامعتبر"
+
+#: app/Http/Controllers/TaskController.php:424
+#, php-format
+msgid "Invalid property: %s"
+msgstr "ویژگی نامعتبر: %s"
+
+#: app/Services/StageService.php:408 app/Services/UserService.php:286
+msgid "Invalid sort or orderBy parameter"
+msgstr "پارامتر مرتب‌سازی یا orderBy نامعتبر"
+
+#: app/Http/Controllers/TaskController.php:494
+msgid "Invalid Stage"
+msgstr "مرحله نامعتبر"
+
+#: app/Http/Controllers/BoardController.php:925
+msgid "Invalid stage IDs provided"
+msgstr "شناسه‌های مرحله نامعتبر ارائه شده است"
+
+#: app/Http/Controllers/OptionsController.php:576
+msgid "Invalid view type"
+msgstr "نوع نمایش نامعتبر"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:132
+msgid "Keeping it blank will select priority to low"
+msgstr "خالی گذاشتن اولویت را پایین تنظیم می‌کند"
+
+#: app/Http/Controllers/LabelController.php:83
+msgid "Label has been added"
+msgstr "برچسب اضافه شد"
+
+#: app/Http/Controllers/LabelController.php:60
+msgid "Label has been created"
+msgstr "برچسب ایجاد شد"
+
+#: app/Http/Controllers/LabelController.php:110
+#: app/Http/Controllers/LabelController.php:123
+msgid "Label has been deleted"
+msgstr "برچسب حذف شد"
+
+#: app/Http/Controllers/LabelController.php:143
+msgid "Label has been updated"
+msgstr "برچسب به‌روزرسانی شد"
+
+#: app/Models/Task.php:715
+msgid "Labels"
+msgstr "برچسب‌ها"
+
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:59
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:71
+msgid "Leave empty to target any stage of this board"
+msgstr "خالی بگذارید تا هر مرحله این تخته هدف باشد"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:85
+#: app/Hooks/Handlers/AdminMenuHandler.php:451
+msgid "Low"
+msgstr "پایین"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:452
+msgid "Medium"
+msgstr "متوسط"
+
+#: app/Http/Controllers/BoardController.php:678
+msgid "Member added successfully"
+msgstr "عضو با موفقیت اضافه شد"
+
+#: app/Http/Controllers/OptionsController.php:205
+msgid "Member has been set super admin successfully!"
+msgstr "عضو با موفقیت به عنوان ابرمدیر تنظیم شد!"
+
+#: app/Http/Controllers/BoardController.php:661
+msgid "Member removed successfully"
+msgstr "عضو با موفقیت حذف شد"
+
+#: app/Http/Controllers/OptionsController.php:330
+msgid "Members added to boards"
+msgstr "اعضا به تخته‌ها اضافه شدند"
+
+#: app/Http/Controllers/TaskController.php:719
+msgid "Mentioned"
+msgstr "ذکر شده"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:142
+#, php-format
+msgid "mentioned you in a comment on %1$s on %2$s board."
+msgstr "شما را در یک نظر در %1$s در تخته %2$s ذکر کرد."
+
+#: app/Hooks/Handlers/NotificationHandler.php:137
+#, php-format
+msgid "moved %1$s task to %2$s board."
+msgstr "وظیفه %1$s را به تخته %2$s منتقل کرد."
+
+#: app/Hooks/Handlers/ScheduleHandler.php:61
+#: app/Hooks/Handlers/ScheduleHandler.php:62
+msgid "New comment has been added on task"
+msgstr "نظر جدید به وظیفه اضافه شد"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:74
+msgid "New Reply on Your Task Comment"
+msgstr "پاسخ جدید به نظر وظیفه شما"
+
+#: app/Http/Controllers/NotificationController.php:103
+msgid "Notification is updated"
+msgstr "اعلان به‌روزرسانی شد"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:83
+msgid "Notification Settings"
+msgstr "تنظیمات اعلان"
+
+#: app/Http/Controllers/OptionsController.php:346
+msgid "Notification settings are updated"
+msgstr "تنظیمات اعلان به‌روزرسانی شد"
+
+#: app/Http/Controllers/BoardController.php:319
+msgid "Onboarding skipped successfully"
+msgstr "راه‌اندازی اولیه با موفقیت رد شد"
+
+#: app/Http/Controllers/BoardController.php:933
+msgid "One or both stages do not exist or do not belong to this board"
+msgstr "یک یا هر دو مرحله وجود ندارند یا متعلق به این تخته نیستند"
+
+#: app/Http/Controllers/TaskController.php:731
+msgid "Others"
+msgstr "سایر"
+
+#: app/Http/Controllers/TaskController.php:713
+msgid "Overdue"
+msgstr "گذشته"
+
+#: app/Models/Task.php:643
+msgid "Parent Task"
+msgstr "وظیفه والد"
+
+#: app/Models/Task.php:646
+msgid "Parent Task ID of the subtask. Example: 1"
+msgstr "شناسه وظیفه والد زیروظیفه. مثال: 1"
+
+#: app/Views/emails/subtask-reminder.php:56
+msgid "Parent Task:"
+msgstr "وظیفه والد:"
+
+#: app/Http/Controllers/OptionsController.php:744
+msgid "Plugin is being installed"
+msgstr "افزونه در حال نصب است"
+
+#: app/Models/Task.php:622
+msgid "Position"
+msgstr "موقعیت"
+
+#: app/Views/emails/template.php:24 app/Views/emails/comment-added.php:31
+msgid "Powered By"
+msgstr "قدرت گرفته از"
+
+#: app/Models/Task.php:615 app/Models/Task.php:661
+#: app/Hooks/Handlers/FluentCrmIntegration.php:171
+msgid "Priority"
+msgstr "اولویت"
+
+#: app/Models/Task.php:664
+msgid "Priority of the task (low | medium | high). Example: \\\"medium\\\" "
+msgstr "اولویت وظیفه (پایین | متوسط | بالا). مثال: \\\"متوسط\\\" "
+
+#: app/Http/Controllers/CommentController.php:313
+msgid "private"
+msgstr "خصوصی"
+
+#: app/Views/admin/menu.php:11
+msgid "Pro"
+msgstr "حرفه‌ای"
+
+#: app/Http/Controllers/CommentController.php:313
+msgid "public"
+msgstr "عمومی"
+
+#: app/Http/Controllers/OptionsController.php:646
+msgid "Reliable email delivery with SMTP"
+msgstr "ارسال ایمیل قابل اعتماد با SMTP"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:68
+#, php-format
+msgid "replied on your comment on %1$s on %2$s board."
+msgstr "به نظر شما در %1$s در تخته %2$s پاسخ داد."
+
+#: app/Http/Controllers/CommentController.php:235
+msgid "Reply has been deleted"
+msgstr "پاسخ حذف شد"
+
+#: app/Http/Controllers/CommentController.php:222
+msgid "Reply has been updated"
+msgstr "پاسخ به‌روزرسانی شد"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:119
+#: app/Hooks/Handlers/AdminMenuHandler.php:120
+#: app/Hooks/Handlers/AdminMenuHandler.php:200
+msgid "Reports"
+msgstr "گزارش‌ها"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:139
+msgid "Restore Board"
+msgstr "بازگردانی تخته"
+
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedBoardTrigger.php:54
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedTaskTrigger.php:55
+msgid "Run When"
+msgstr "اجرا زمانی که"
+
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:51
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:52
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedBoardTrigger.php:50
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedBoardTrigger.php:51
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedTaskTrigger.php:51
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedTaskTrigger.php:52
+#: app/Services/TransStrings.php:686
+msgid "Select Board"
+msgstr "انتخاب تخته"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:46
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:47
+msgid "Select Board & It's stage"
+msgstr "انتخاب تخته و مرحله آن"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:130
+msgid "Select Priority"
+msgstr "انتخاب اولویت"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:71
+msgid "Select Task Template"
+msgstr "انتخاب قالب وظیفه"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:72
+msgid "Select Template"
+msgstr "انتخاب قالب"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:41
+msgid "Select which Board & Stage where task will be created"
+msgstr "انتخاب تخته و مرحله برای ایجاد وظیفه"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:108
+#: app/Hooks/Handlers/AdminMenuHandler.php:128
+#: app/Hooks/Handlers/AdminMenuHandler.php:129
+#: app/Hooks/Handlers/AdminMenuHandler.php:209 app/Services/TransStrings.php
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: app/Http/Controllers/OptionsController.php:700
+#: app/Http/Controllers/OptionsController.php:945
+msgid "Settings are saved"
+msgstr "تنظیمات ذخیره شد"
+
+#: app/Models/Task.php:610
+msgid "Slug"
+msgstr "نامک"
+
+#: app/Http/Controllers/OptionsController.php:709
+msgid "Sorry! you do not have permission to install plugin"
+msgstr "متأسفانه! شما مجوز نصب افزونه را ندارید"
+
+#: app/Hooks/Handlers/ExternalPages.php:74 app/Models/Task.php:621
+#: app/Models/Task.php:679
+msgid "Source"
+msgstr "منبع"
+
+#: app/Models/Task.php:685
+msgid "Source Id"
+msgstr "شناسه منبع"
+
+#: app/Models/Task.php:619 app/Models/Task.php:637
+#: app/Hooks/Handlers/FluentCrmIntegration.php:168
+msgid "Stage"
+msgstr "مرحله"
+
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:27
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:44
+msgid "Stage Changed"
+msgstr "مرحله تغییر کرد"
+
+#: app/Services/TaskService.php:39
+msgid "Stage doesn't exists"
+msgstr "مرحله وجود ندارد"
+
+#: app/Http/Controllers/BoardController.php:466
+msgid "Stage has been archived"
+msgstr "مرحله بایگانی شد"
+
+#: app/Http/Controllers/BoardController.php:915
+msgid "stage has been created"
+msgstr "مرحله ایجاد شد"
+
+#: app/Http/Controllers/BoardController.php:484
+msgid "Stage has been restored"
+msgstr "مرحله بازگردانی شد"
+
+#: app/Http/Controllers/StageController.php:29
+#: app/Http/Controllers/StageController.php:104
+msgid "Stage has been updated"
+msgstr "مرحله به‌روزرسانی شد"
+
+#: app/Views/emails/subtask-reminder.php:67
+msgid "Stage:"
+msgstr "مرحله:"
+
+#: app/Http/Controllers/BoardController.php:498
+msgid "Stages Reordered"
+msgstr "مراحل مرتب شدند"
+
+#: app/Models/Task.php:617 app/Models/Task.php:673
+#: app/Hooks/Handlers/FluentCrmIntegration.php:169
+msgid "Start Date"
+msgstr "تاریخ شروع"
+
+#: app/Models/Task.php:612 app/Models/Task.php:649
+msgid "Status"
+msgstr "وضعیت"
+
+#: app/Views/emails/subtask-reminder.php:46
+msgid "Subtask Details:"
+msgstr "جزئیات زیروظیفه:"
+
+#: app/Views/emails/subtask-reminder.php:50
+msgid "Subtask:"
+msgstr "زیروظیفه:"
+
+#: app/Models/Task.php:623
+msgid "Subtasks"
+msgstr "زیروظایف"
+
+#: app/Http/Controllers/WebhookController.php:194
+msgid "Successfully Created the Outgoing WebHook"
+msgstr "وب‌هوک خروجی با موفقیت ایجاد شد"
+
+#: app/Http/Controllers/WebhookController.php:61
+msgid "Successfully Created the WebHook"
+msgstr "وب‌هوک با موفقیت ایجاد شد"
+
+#: app/Http/Controllers/WebhookController.php:273
+msgid "Successfully deleted the outgoing webhook"
+msgstr "وب‌هوک خروجی با موفقیت حذف شد"
+
+#: app/Http/Controllers/WebhookController.php:81
+msgid "Successfully deleted the webhook"
+msgstr "وب‌هوک با موفقیت حذف شد"
+
+#: app/Http/Controllers/WebhookController.php:251
+msgid "Successfully updated the outgoing webhook"
+msgstr "وب‌هوک خروجی با موفقیت به‌روزرسانی شد"
+
+#: app/Http/Controllers/WebhookController.php:71
+msgid "Successfully updated the webhook"
+msgstr "وب‌هوک با موفقیت به‌روزرسانی شد"
+
+#: app/Views/notification.php:192
+msgid "support@karasunoprojectmanager.com"
+msgstr "پشتیبانی@karasuno.com"
+
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:69
+msgid "Target stage"
+msgstr "مرحله هدف"
+
+#: app/Http/Controllers/TaskController.php:337
+msgid "Task cover photo has been updated"
+msgstr "عکس کاور وظیفه به‌روزرسانی شد"
+
+#: app/Http/Controllers/TaskController.php:686
+msgid "Task Cover removed successfully"
+msgstr "کاور وظیفه با موفقیت حذف شد"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:54
+msgid "Task Create Type"
+msgstr "نوع ایجاد وظیفه"
+
+#: app/Views/emails/subtask-reminder.php:46
+msgid "Task Details:"
+msgstr "جزئیات وظیفه:"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:396
+#: app/Hooks/Handlers/ScheduleHandler.php:405
+msgid "Task due date has been changed"
+msgstr "تاریخ سررسید وظیفه تغییر کرد"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:445
+#: app/Hooks/Handlers/ScheduleHandler.php:454
+msgid "Task has been archived"
+msgstr "وظیفه بایگانی شد"
+
+#: app/Http/Controllers/TaskController.php:880
+msgid "Task has been cloned successfully"
+msgstr "وظیفه با موفقیت کپی شد"
+
+#: app/Http/Controllers/TaskController.php:629
+msgid "Task has been created"
+msgstr "وظیفه ایجاد شد"
+
+#: app/Http/Controllers/TaskController.php:362
+msgid "Task has been deleted"
+msgstr "وظیفه حذف شد"
+
+#: app/Http/Controllers/TaskController.php:169
+msgid "Task has been successfully created"
+msgstr "وظیفه با موفقیت ایجاد شد"
+
+#: app/Http/Controllers/TaskController.php:296
+#: app/Http/Controllers/TaskController.php:532
+msgid "Task has been updated"
+msgstr "وظیفه به‌روزرسانی شد"
+
+#: app/Http/Controllers/TaskController.php:190
+msgid "Task not found"
+msgstr "وظیفه یافت نشد"
+
+#: app/Views/emails/daily.php:29
+msgid "task of board"
+msgstr "وظیفه تخته"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:346
+#: app/Hooks/Handlers/ScheduleHandler.php:355
+msgid "Task stage has been changed"
+msgstr "مرحله وظیفه تغییر کرد"
+
+#: app/Http/Controllers/TaskController.php:346
+msgid "Task status has been updated"
+msgstr "وضعیت وظیفه به‌روزرسانی شد"
+
+#: app/Models/Task.php:609 app/Hooks/Handlers/FluentCrmIntegration.php:167
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:83
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:84
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:96
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:97
+msgid "Task Title"
+msgstr "عنوان وظیفه"
+
+#: app/Views/emails/subtask-reminder.php:50
+msgid "Task:"
+msgstr "وظیفه:"
+
+#: app/Views/emails/daily.php:15
+msgid "Tasks Due Today:"
+msgstr "وظایف سررسید امروز:"
+
+#: app/Http/Controllers/StageController.php:65
+msgid "Tasks has been sorted"
+msgstr "وظایف مرتب شدند"
+
+#: app/Http/Controllers/BoardController.php:949
+msgid "Tasks have been archived"
+msgstr "وظایف بایگانی شدند"
+
+#: app/Http/Controllers/BoardController.php:939
+msgid "Tasks have been moved"
+msgstr "وظایف منتقل شدند"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:525
+#, php-format
+msgid "Thank you for using <a href=\\\"%s\\\">Karasuno Project Manager</a>"
+msgstr "از استفاده از <a href=\\\"%s\\\">مدیر پروژه کاراسونو</a> متشکریم"
+
+#: app/Http/Controllers/BoardController.php:1163
+msgid "The Board has been pinned"
+msgstr "تخته پین شد"
+
+#: app/Models/Task.php:670 app/Models/Task.php:700
+#: app/Http/Controllers/CommentController.php:275
+msgid "The file must be a image type."
+msgstr "فایل باید از نوع تصویر باشد."
+
+#: app/Models/Task.php:694
+msgid "The ID of the associated FluentCRM contact. Example: 6465"
+msgstr "شناسه مخاطب FluentCRM مرتبط. مثال: 6465"
+
+#: app/Models/Task.php:688
+msgid "The source Id of the task (if any). Example: \\\"bcy664fh177\\\""
+msgstr "شناسه منبع وظیفه (در صورت وجود). مثال: \\\"bcy664fh177\\\""
+
+#: app/Models/Task.php:682
+msgid "The source of the task. Example: \\\"jira\\\""
+msgstr "منبع وظیفه. مثال: \\\"jira\\\""
+
+#: app/Http/Controllers/BoardController.php:760
+msgid "The stage is made admin only!"
+msgstr "مرحله فقط برای مدیر شد!"
+
+#: app/Http/Controllers/BoardController.php:754
+msgid "The stage is made public!"
+msgstr "مرحله عمومی شد!"
+
+#: app/Models/Task.php:640 app/Models/Task.php:676 app/Models/Task.php:652
+msgid "The status of the task (open | closed). Example: \\\"closed\\\""
+msgstr "وضعیت وظیفه (باز | بسته). مثال: \\\"بسته\\\""
+
+#: app/Http/Controllers/OptionsController.php:645
+#: app/Views/emails/subtask-reminder.php:33
+msgid "there"
+msgstr "آنجا"
+
+#: app/Http/Controllers/CommentController.php:314
+#, php-format
+msgid "This comment is now %s"
+msgstr "این نظر اکنون %s است"
+
+#: app/Http/Controllers/OptionsController.php:670
+msgid "This feature is only available in Karasuno Project Manager Pro"
+msgstr "این ویژگی فقط در Karasuno Project Manager Pro در دسترس است"
+
+#: app/Http/Controllers/OptionsController.php:925
+msgid "This feature is only available in Karasuno Project Manager Pro. Please upgrade."
+msgstr "این ویژگی فقط در مدیریت پروژه کاراسونو Pro در دسترس است. لطفاً ارتقا دهید."
+
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:28
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedBoardTrigger.php:27
+msgid "This will run when a contact will be added to a board"
+msgstr "این زمانی اجرا می‌شود که یک مخاطب به تخته اضافه شود"
+
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedTaskTrigger.php:28
+msgid "This will run when a contact will be added to a task"
+msgstr "این زمانی اجرا می‌شود که یک مخاطب به وظیفه اضافه شود"
+
+#: app/Models/Task.php:631
+msgid "Title"
+msgstr "عنوان"
+
+#: app/Models/Task.php:634
+msgid "Title of the task."
+msgstr "عنوان وظیفه."
+
+#: app/Models/Task.php:613
+msgid "Type"
+msgstr "نوع"
+
+#: app/Http/Controllers/CommentController.php:161
+#: app/Http/Controllers/CommentController.php:216
+#: app/Http/Controllers/CommentController.php:304
+msgid "Unauthorized Action"
+msgstr "عمل غیرمجاز"
+
+#: app/Http/Controllers/TaskController.php:707
+msgid "Upcoming"
+msgstr "آینده"
+
+#: app/Http/Controllers/BoardController.php:672
+msgid "User already a member"
+msgstr "کاربر قبلاً عضو است"
+
+#: app/Http/Controllers/OptionsController.php:219
+msgid "User has been removed as super admin successfully!"
+msgstr "کاربر با موفقیت از ابرمدیر حذف شد!"
+
+#: app/Http/Controllers/OptionsController.php:259
+msgid "User removed as super admin"
+msgstr "کاربر از ابرمدیر حذف شد"
+
+#: app/Http/Controllers/OptionsController.php:279
+msgid "User Removed from Board successfully!"
+msgstr "کاربر با موفقیت از تخته حذف شد!"
+
+#: app/Views/emails/subtask-reminder.php:92
+msgid "View Subtask"
+msgstr "مشاهده زیروظیفه"
+
+#: app/Views/emails/subtask-reminder.php:92
+msgid "View Task"
+msgstr "مشاهده وظیفه"
+
+#: app/Views/notification.php:177
+msgid "We are here for you"
+msgstr "ما اینجا برای شما هستیم"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:118
+msgid "Webhooks"
+msgstr "وب‌هوک‌ها"
+
+#: app/Http/Controllers/OptionsController.php:635
+msgid "WPManageNinja"
+msgstr "Karasuno Team"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:147
+#: app/Hooks/Handlers/ScheduleHandler.php:156
+msgid "You are mentioned in a comment"
+msgstr "شما در یک نظر ذکر شده‌اید"
+
+#: app/Http/Controllers/OptionsController.php:372
+msgid "You do not have permission to access this route"
+msgstr "شما مجوز دسترسی به این مسیر را ندارید"
+
+#: app/Http/Controllers/BoardController.php:976
+msgid "You do not have permission to duplicate board"
+msgstr "شما مجوز تکثیر تخته را ندارید"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:222
+msgid "you have been assigned to subtask"
+msgstr "شما به زیروظیفه اختصاص داده شده‌اید"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:231
+msgid "You have been assigned to task"
+msgstr "شما به وظیفه اختصاص داده شده‌اید"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:199
+msgid "you have been assigned to task"
+msgstr "شما به وظیفه اختصاص داده شده‌اید"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:298
+msgid "you have been removed from subtask"
+msgstr "شما از زیروظیفه حذف شده‌اید"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:304
+msgid "You have been removed from task"
+msgstr "شما از وظیفه حذف شده‌اید"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:275
+msgid "you have been removed from task"
+msgstr "شما از وظیفه حذف شده‌اید"
+
+#: app/Services/TransStrings.php:22
+msgid "Add Board"
+msgstr "افزودن تخته"
+
+#: app/Services/TransStrings.php:32
+msgid "Add Task"
+msgstr "افزودن وظیفه"
+
+#: app/Services/TransStrings.php:48
+msgid "All Boards"
+msgstr "همه تخته‌ها"
+
+#: app/Services/TransStrings.php:51
+msgid "Archive Task"
+msgstr "بایگانی وظیفه"
+
+#: app/Services/TransStrings.php:89
+msgid "Change Cover"
+msgstr "تغییر کاور"
+
+#: app/Services/TransStrings.php:143
+msgid "Filter"
+msgstr "فیلتر"
+
+#: app/Services/TransStrings.php:167
+msgid "Join as Assignee"
+msgstr "پیوستن به عنوان اختصاص‌یافته"
+
+#: app/Services/TransStrings.php:168
+msgid "Kanban"
+msgstr "کانبان"
+
+#: app/Services/TransStrings.php:201
+msgid "Move"
+msgstr "انتقال"
+
+#: app/Services/TransStrings.php:244
+msgid "Open"
+msgstr "باز"
+
+#: app/Services/TransStrings.php:288
+msgid "Search Boards"
+msgstr "جستجوی تخته‌ها"
+
+#: app/Services/TransStrings.php:300
+msgid "Set Date"
+msgstr "تنظیم تاریخ"
+
+#: app/Services/TransStrings.php:367
+msgid "Watch"
+msgstr "تماشا"
+
+#: app/Services/TransStrings.php:441
+msgid "Add a more detailed description of the task here"
+msgstr "توضیحات دقیق‌تر وظیفه را اینجا اضافه کنید"
+
+#: app/Services/TransStrings.php:487
+msgid "All Activities"
+msgstr "همه فعالیت‌ها"
+
+#: app/Services/TransStrings.php:496
+msgid "Write a comment"
+msgstr "نوشتن نظر"
+
+#: app/Services/TransStrings.php:458
+msgid "Incomplete Tasks"
+msgstr "وظایف ناقص"
+
+#: app/Services/TransStrings.php:459
+msgid "Completed Tasks"
+msgstr "وظایف تکمیل شده"
+
+#: app/Services/TransStrings.php:460
+msgid "Overdue Tasks"
+msgstr "وظایف معوق"
+
+#: app/Services/TransStrings.php:461
+msgid "Total Tasks"
+msgstr "کل وظایف"
+
+#: app/Services/TransStrings.php
+msgid "In Progress"
+msgstr "در حال انجام"
+
+#: app/Services/TransStrings.php:198
+msgid "Members Role"
+msgstr "نقش اعضا"
+
+#: app/Services/TransStrings.php:570
+msgid "General Settings"
+msgstr "تنظیمات عمومی"
+
+#: app/Services/TransStrings.php:142
+msgid "Features & Modules"
+msgstr "ویژگی‌ها و ماژول‌ها"
+
+#: app/Services/TransStrings.php:183
+msgid "License Management"
+msgstr "مدیریت مجوز"
+
+#: app/Services/TransStrings.php:709
+msgid "Enable Daily Reminder"
+msgstr "فعال‌سازی یادآوری روزانه"
+
+#: app/Services/TransStrings.php:710
+msgid "Set Daily Reminder Time"
+msgstr "تنظیم زمان یادآوری روزانه"
+
+#: app/Services/TransStrings.php:681
+msgid "Add Webhook"
+msgstr "افزودن وب‌هوک"
+
+#: app/Services/TransStrings.php:682
+msgid "No Data Found"
+msgstr "داده‌ای یافت نشد"
+
+#: app/Services/TransStrings.php:25
+msgid "Add Member"
+msgstr "افزودن عضو"
+
+#: app/Services/TransStrings.php:290
+msgid "Search member"
+msgstr "جستجوی عضو"
+
+#: app/Services/TransStrings.php:446
+msgid "WordPress Administrator"
+msgstr "مدیر وردپرس"
+
+#: app/Services/TransStrings.php:47
+msgid "All Access"
+msgstr "دسترسی کامل"
+
+#: app/Services/TransStrings.php:30
+msgid "Add Stage"
+msgstr "افزودن مرحله"
+
+#: app/Services/TransStrings.php:849
+msgid "Set Dates"
+msgstr "تنظیم تاریخ‌ها"
+
+#: app/Services/TransStrings.php:42
+msgid "Advanced Modules"
+msgstr "ماژول‌های پیشرفته"
+
+#: app/Services/TransStrings.php:265
+msgid "Recommended Plugins and Addons"
+msgstr "افزونه‌ها و افزودنی‌های پیشنهادی"
+
+#: app/Services/TransStrings.php:346
+msgid "Time Tracking"
+msgstr "ردیابی زمان"
+
+#: app/Services/TransStrings.php:661
+msgid "Enable Recurring Task Feature"
+msgstr "فعال‌سازی ویژگی وظایف تکراری"
+
+#: app/Services/TransStrings.php:662
+msgid "Menu Position"
+msgstr "موقعیت منو"
+
+#: app/Services/TransStrings.php:140
+msgid "Enable Time Tracking Feature"
+msgstr "فعال‌سازی ویژگی ردیابی زمان"
+
+#: app/Services/TransStrings.php:711
+msgid "Server Time:"
+msgstr "زمان سرور:"
+
+#: app/Services/TransStrings.php:712
+msgid "Server Timezone:"
+msgstr "منطقه زمانی سرور:"
+
+#: app/Services/TransStrings.php:680
+msgid "Type and Enter..."
+msgstr "تایپ کنید و Enter بزنید..."
+
+#: app/Services/TransStrings.php:684
+msgid "Webhook Name*"
+msgstr "نام وب‌هوک*"
+
+#: app/Services/TransStrings.php:685
+msgid "Board*"
+msgstr "تخته*"
+
+#: app/Services/TransStrings.php:687
+msgid "Default Stage*"
+msgstr "مرحله پیش‌فرض*"
+
+#: app/Services/TransStrings.php:688
+msgid "Select Stage"
+msgstr "انتخاب مرحله"
+
+#: app/Services/TransStrings.php:694
+msgid "Create New Incoming Webhook"
+msgstr "ایجاد وب‌هوک ورودی جدید"
+
+#: app/Services/TransStrings.php:695
+msgid "Are you sure you want to delete this webhook?"
+msgstr "آیا مطمئن هستید که می‌خواهید این وب‌هوک را حذف کنید؟"
+
+#: app/Services/TransStrings.php:693
+msgid "Update"
+msgstr "به‌روزرسانی"
+
+#: app/Services/TransStrings.php
+msgid "Enter your business name"
+msgstr "نام کسب‌وکار خود را وارد کنید"
+
+#: app/Services/TransStrings.php
+msgid "Full business address"
+msgstr "آدرس کامل کسب‌وکار"
+
+#: app/Services/TransStrings.php
+msgid "Add Logo"
+msgstr "افزودن لوگو"
+
+#: app/Services/TransStrings.php
+msgid "Accepted: jpg, png, svg (max 500KB)"
+msgstr "فرمت‌های قابل قبول: jpg، png، svg (حداکثر 500KB)"
+
+#: app/Services/TransStrings.php
+msgid "Logo may appear in emails & public pages"
+msgstr "لوگو ممکن است در ایمیل‌ها و صفحات عمومی نمایش داده شود"
+
+#: app/Services/TransStrings.php
+msgid "This name will be used in emails & public interfaces"
+msgstr "این نام در ایمیل‌ها و رابط‌های عمومی استفاده می‌شود"
+
+#: app/Services/TransStrings.php
+msgid "Address may appear in email footers for compliance"
+msgstr "آدرس ممکن است در پاورقی ایمیل‌ها برای رعایت قوانین نمایش داده شود"
+
+#: app/Services/TransStrings.php
+msgid "Reminder will be sent at the selected time based on the server timezone below"
+msgstr "یادآوری در زمان انتخاب شده بر اساس منطقه زمانی سرور زیر ارسال می‌شود"
+
+#: app/Services/TransStrings.php
+msgid "Used for daily summary notifications"
+msgstr "برای اعلان‌های خلاصه روزانه استفاده می‌شود"
+
+#: app/Services/TransStrings.php
+msgid "Manage media file storage location"
+msgstr "مدیریت محل ذخیره‌سازی فایل‌های رسانه"
+
+#: app/Services/TransStrings.php
+msgid "Load KarasunoProjectManager in frontend"
+msgstr "بارگذاری مدیریت پروژه کاراسونو در فرانت‌اند"
+
+#: app/Services/TransStrings.php
+msgid "Automate recurring task creation"
+msgstr "خودکارسازی ایجاد وظایف تکراری"
+
+#: app/Services/TransStrings.php
+msgid "Track time on tasks and get detailed reports"
+msgstr "ردیابی زمان روی وظایف و دریافت گزارش‌های تفصیلی"
+
+#: app/Services/TransStrings.php
+msgid "Menu Position: Standalone / In FluentCRM"
+msgstr "موقعیت منو: مستقل / در FluentCRM"
+
+#: app/Services/TransStrings.php
+msgid "Disabled"
+msgstr "غیرفعال"
+
+#: app/Services/TransStrings.php
+msgid "Enabled"
+msgstr "فعال"
+
+#: app/Services/TransStrings.php
+msgid "Learn more"
+msgstr "بیشتر بدانید"
+
+#: app/Services/TransStrings.php
+msgid "Stand - Alone"
+msgstr "مستقل"
+
+#: app/Services/TransStrings.php
+msgid "In FluentCRM"
+msgstr "در FluentCRM"
+
+#: app/Services/TransStrings.php
+msgid "Add Attachment"
+msgstr "افزودن پیوست"
+
+#: app/Services/TransStrings.php
+msgid "Attachment"
+msgstr "پیوست"
+
+#: app/Services/TransStrings.php
+msgid "Attachments"
+msgstr "پیوست‌ها"
+
+#: app/Services/TransStrings.php
+msgid "Choose a file or drag & drop it here."
+msgstr "انتخاب فایل یا کشیدن و رها کردن اینجا"
+
+#: app/Services/TransStrings.php
+msgid "Paste a link"
+msgstr "چسباندن لینک"
+
+#: app/Services/TransStrings.php
+msgid "Text to display"
+msgstr "متن نمایش"
+
+#: app/Services/TransStrings.php
+msgid "Add link"
+msgstr "افزودن لینک"
+
+#: app/Services/TransStrings.php
+msgid "Import From"
+msgstr "واردات از"
+
+#: app/Services/TransStrings.php
+msgid "Card"
+msgstr "کارت"
+
+#: app/Services/TransStrings.php
+msgid "List"
+msgstr "لیست"
+
+#: app/Services/TransStrings.php
+msgid "My Boards"
+msgstr "تخته‌های من"
+
+#: app/Services/TransStrings.php
+msgid "No folders"
+msgstr "هیچ پوشه‌ای وجود ندارد"
+
+#: app/Services/TransStrings.php
+msgid "No folders yet"
+msgstr "هنوز پوشه‌ای وجود ندارد"
+
+#: app/Services/TransStrings.php
+msgid "Recently Opened"
+msgstr "اخیراً باز شده"
+
+#: app/Services/TransStrings.php
+msgid "My Tasks"
+msgstr "وظایف من"
+
+#: app/Services/TransStrings.php
+msgid "Configure Tabs"
+msgstr "پیکربندی تب‌ها"
+
+#: app/Services/TransStrings.php
+msgid "Incoming Webhook Settings"
+msgstr "تنظیمات وب‌هوک ورودی"
+
+#: app/Services/TransStrings.php
+msgid "Outgoing Webhook Settings"
+msgstr "تنظیمات وب‌هوک خروجی"
+
+#: app/Services/TransStrings.php
+msgid "Load Karasuno Project Manager in frontend"
+msgstr "بارگذاری Karasuno Project Manager در فرانت‌اند"
+
+#: app/Services/TransStrings.php
+msgid "Plugins that will extend your Karasuno Project Manager Functionalities"
+msgstr "افزونه‌هایی که قابلیت‌های Karasuno Project Manager را گسترش می‌دهند"
+
+#: app/Services/TransStrings.php
+msgid "Webhooks allow external services to be notified when certain events happen. When the specified events happen, we'll send a POST request to each of the URLs you provide. Learn more in our Webhooks Guide"
+msgstr "وب‌هوک‌ها به سرویس‌های خارجی اجازه می‌دهند که هنگام وقوع رویدادهای خاص مطلع شوند. هنگام وقوع رویدادهای مشخص شده، یک درخواست POST به هر یک از URLهای ارائه شده ارسال می‌شود. برای اطلاعات بیشتر به راهنمای وب‌هوک‌ها مراجعه کنید"
+
+#: app/Services/TransStrings.php
+msgid "Import From Trello"
+msgstr "واردات از Trello"
+
+#: app/Services/TransStrings.php
+msgid "Import From Asana"
+msgstr "واردات از Asana"
+
+#: app/Services/TransStrings.php
+msgid "Import From Karasuno Project Manager"
+msgstr "واردات از Karasuno Project Manager"
+
+#: app/Services/TransStrings.php
+msgid "Import From CSV"
+msgstr "واردات از CSV"
+
+#: app/Services/TransStrings.php
+msgid "N/A"
+msgstr "تعریف نشده"
+
+#: app/Services/TransStrings.php
+msgid "Install Fluent Roadmap"
+msgstr "نصب Fluent Roadmap"

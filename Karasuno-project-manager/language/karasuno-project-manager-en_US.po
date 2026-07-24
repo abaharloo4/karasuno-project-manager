@@ -1,0 +1,1132 @@
+# Translation file for Karasuno Project Manager (English)
+# Copyright (C) 2025 Karasuno Team
+# This file is distributed under the same license as the Karasuno Project Manager plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Karasuno Project Manager 1.0.0\n"
+"Report-Msgid-Bugs-To: https://karasuno.com\n"
+"POT-Creation-Date: 2025-11-11 12:00:00+00:00\n"
+"PO-Revision-Date: 2025-11-12 17:58+0330\n"
+"Last-Translator: Karasuno Team <info@karasuno.com>\n"
+"Language-Team: English\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n==1);\n"
+"X-Generator: Poedit 2.2\n"
+
+#: app/Http/Controllers/OptionsController.php:900
+#, fuzzy
+msgid "(no title)"
+msgstr "(no title)"
+
+#: app/Services/Helper.php:553
+msgid "1 day before"
+msgstr "1 day before"
+
+#: app/Services/Helper.php:551
+msgid "1 hour before"
+msgstr "1 hour before"
+
+#: app/Services/Helper.php:555
+msgid "1 week before"
+msgstr "1 week before"
+
+#: app/Services/Helper.php:554
+msgid "2 days before"
+msgstr "2 days before"
+
+#: app/Services/Helper.php:552
+msgid "2 hours before"
+msgstr "2 hours before"
+
+#: app/Services/Helper.php:550
+msgid "30 minutes before"
+msgstr "30 minutes before"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:73
+msgid "A reply has been added to your comment on a task."
+msgstr "A reply has been added to your comment on a task."
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:62
+msgid "About this Board"
+msgstr "About this Board"
+
+#: app/Http/Controllers/OptionsController.php:623
+msgid "Activate Fluent Forms"
+msgstr "Activate Fluent Forms"
+
+#: app/Http/Controllers/OptionsController.php:644
+msgid "Activate Fluent SMTP"
+msgstr "Activate Fluent SMTP"
+
+#: app/Http/Controllers/OptionsController.php:634
+msgid "Activate Fluent Support"
+msgstr "Activate Fluent Support"
+
+#: app/Http/Controllers/OptionsController.php:613
+msgid "Activate FluentCRM"
+msgstr "Activate FluentCRM"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:443
+msgid "Activities"
+msgstr "Activities"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:433
+msgid "All"
+msgstr "All"
+
+#: app/Models/Task.php:718
+msgid "An array of label IDs or titles. Example: [1, \\\"feature\\\", 44]"
+msgstr "An array of label IDs or titles. Example: [1, \\\"feature\\\", 44]"
+
+#: app/Models/Task.php:724
+msgid "An array of WP User IDs. Example: [1,2,44]"
+msgstr "An array of WP User IDs. Example: [1,2,44]"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:154
+msgid "Archive Board"
+msgstr "Archive Board"
+
+#: app/Models/Task.php:618
+msgid "Archive Date"
+msgstr "Archive Date"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:111
+msgid "Archived Items"
+msgstr "Archived Items"
+
+#: app/Http/Controllers/TaskController.php:701
+msgid "Assigned"
+msgstr "Assigned"
+
+#: app/Models/Task.php:721
+msgid "Assignees"
+msgstr "Assignees"
+
+#: app/Models/Task.php:706
+msgid "Associated CRM Contact First Name. Example: \\\"John\\\""
+msgstr "Associated CRM Contact First Name. Example: \\\"John\\\""
+
+#: app/Models/Task.php:712
+msgid "Associated CRM Contact Last Name"
+msgstr "Associated CRM Contact Last Name"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:125
+msgid "Associated CRM Contacts"
+msgstr "Associated CRM Contacts"
+
+#: app/Http/Controllers/BoardController.php:890
+msgid "Associated Crm Member has been updated"
+msgstr "Associated Crm Member has been updated"
+
+#: app/Http/Controllers/TaskController.php:793
+msgid "At least one tab must be visible"
+msgstr "At least one tab must be visible"
+
+#: app/Http/Controllers/CommentController.php:292
+msgid "attachment has been added"
+msgstr "attachment has been added"
+
+#: app/Http/Controllers/BoardController.php:810
+#: app/Http/Controllers/BoardController.php:1144
+msgid "Background updated successfully"
+msgstr "Background updated successfully"
+
+#: app/Models/Task.php:620
+msgid "Board"
+msgstr "Board"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:69
+msgid "Board Activity"
+msgstr "Board Activity"
+
+#: app/Services/TaskService.php:34
+msgid "Board doesn't exists"
+msgstr "Board doesn't exists"
+
+#: app/Http/Controllers/BoardController.php:1058
+msgid "Board has been archived successfully!"
+msgstr "Board has been archived successfully!"
+
+#: app/Http/Controllers/BoardController.php:305
+msgid "Board has been created"
+msgstr "Board has been created"
+
+#: app/Http/Controllers/BoardController.php:361
+msgid "Board has been created successfully"
+msgstr "Board has been created successfully"
+
+#: app/Http/Controllers/BoardController.php:522
+msgid "Board has been deleted"
+msgstr "Board has been deleted"
+
+#: app/Http/Controllers/BoardController.php:1072
+msgid "Board has been restored successfully!"
+msgstr "Board has been restored successfully!"
+
+#: app/Http/Controllers/BoardController.php:450
+#: app/Http/Controllers/BoardController.php:1046
+msgid "Board has been updated"
+msgstr "Board has been updated"
+
+#: app/Http/Controllers/TaskController.php:162
+msgid "Board id is not valid"
+msgstr "Board id is not valid"
+
+#: app/Http/Controllers/BoardController.php:805
+msgid "Board id is required"
+msgstr "Board id is required"
+
+#: app/Http/Controllers/BoardController.php:1173
+msgid "Board is not pinned"
+msgstr "Board is not pinned"
+
+#: app/Http/Controllers/BoardController.php:1178
+msgid "Board is removed from pinned boards"
+msgstr "Board is removed from pinned boards"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:90
+msgid "Board Labels"
+msgstr "Board Labels"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:104
+msgid "Board Members"
+msgstr "Board Members"
+
+#: app/Http/Controllers/NotificationController.php:84
+msgid "Board notification settings have been updated"
+msgstr "Board notification settings have been updated"
+
+#: app/Http/Controllers/StageController.php:79
+msgid "Board stage has been updated"
+msgstr "Board stage has been updated"
+
+#: app/Models/Task.php:611
+msgid "Board Title"
+msgstr "Board Title"
+
+#: app/Views/emails/subtask-reminder.php:62
+msgid "Board:"
+msgstr "Board:"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:108
+#: app/Hooks/Handlers/AdminMenuHandler.php:109
+#: app/Hooks/Handlers/AdminMenuHandler.php:191
+msgid "Boards"
+msgstr "Boards"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:76
+msgid "Change Background"
+msgstr "Change Background"
+
+#: app/Http/Controllers/OptionsController.php:624
+#: app/Http/Controllers/CommentController.php:133
+msgid "Comment has been added"
+msgstr "Comment has been added"
+
+#: app/Http/Controllers/CommentController.php:193
+msgid "Comment has been deleted"
+msgstr "Comment has been deleted"
+
+#: app/Http/Controllers/CommentController.php:180
+msgid "Comment has been updated"
+msgstr "Comment has been updated"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:57
+#, php-format
+msgid "commented on %1$s on %2$s board."
+msgstr "commented on %1$s on %2$s board."
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:438
+msgid "Comments"
+msgstr "Comments"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:226
+msgid "Community"
+msgstr "Community"
+
+#: app/Http/Controllers/TaskController.php:725
+msgid "Completed"
+msgstr "Completed"
+
+#: app/Models/Task.php:624
+msgid "Completion"
+msgstr "Completion"
+
+#: app/Http/Controllers/TaskController.php:820
+msgid "Configuration saved successfully"
+msgstr "Configuration saved successfully"
+
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedBoardTrigger.php:59
+msgid "Contact added to any of the selected boards"
+msgstr "Contact added to any of the selected boards"
+
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedBoardTrigger.php:26
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedBoardTrigger.php:43
+msgid "Contact Added to Board"
+msgstr "Contact Added to Board"
+
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedTaskTrigger.php:27
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedTaskTrigger.php:44
+msgid "Contact Added to Task"
+msgstr "Contact Added to Task"
+
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedTaskTrigger.php:60
+msgid "Contact added to task in any of the selected boards"
+msgstr "Contact added to task in any of the selected boards"
+
+#: app/Models/Task.php:703
+msgid "Contact First Name"
+msgstr "Contact First Name"
+
+#: app/Models/Task.php:709
+msgid "Contact Last Name"
+msgstr "Contact Last Name"
+
+#: app/Http/Controllers/OptionsController.php:625
+msgid "Create forms and accept payments"
+msgstr "Create forms and accept payments"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:58
+msgid "Create from stratch"
+msgstr "Create from stratch"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:62
+msgid "Create from template"
+msgstr "Create from template"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:26
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:40
+msgid "Create Task"
+msgstr "Create Task"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:27
+msgid "Create Task to the selected Board"
+msgstr "Create Task to the selected Board"
+
+#: app/Models/Task.php:697
+msgid "CRM Contact Email"
+msgstr "CRM Contact Email"
+
+#: app/Models/Task.php:691
+msgid "CRM Contact Id"
+msgstr "CRM Contact Id"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:97
+msgid "Custom Fields"
+msgstr "Custom Fields"
+
+#: app/Http/Controllers/OptionsController.php:636
+msgid "Customer support ticketing"
+msgstr "Customer support ticketing"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:99
+#: app/Hooks/Handlers/AdminMenuHandler.php:100
+#: app/Hooks/Handlers/AdminMenuHandler.php:186
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: app/Http/Controllers/TaskController.php:326
+msgid "Dates have been updated"
+msgstr "Dates have been updated"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:161
+msgid "Delete Board"
+msgstr "Delete Board"
+
+#: app/Models/Task.php:614 app/Models/Task.php:655
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:120
+msgid "Description"
+msgstr "Description"
+
+#: app/Models/Task.php:658
+msgid "Description of the task"
+msgstr "Description of the task"
+
+#: app/Views/emails/subtask-reminder.php:80
+msgid "Description:"
+msgstr "Description:"
+
+#: app/Models/Task.php:616 app/Models/Task.php:667
+#: app/Hooks/Handlers/FluentCrmIntegration.php:170
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:106
+msgid "Due Date"
+msgstr "Due Date"
+
+#: app/Views/emails/subtask-reminder.php:73
+msgid "Due Date:"
+msgstr "Due Date:"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:132
+msgid "Duplicate Board"
+msgstr "Duplicate Board"
+
+#: app/Http/Controllers/OptionsController.php:615
+msgid "Email marketing automation"
+msgstr "Email marketing automation"
+
+#: app/Services/Intergrations/FluentFormIntegration/Bootstrap.php:449
+msgid "Error when submitting data to Karasuno Project Manager server."
+msgstr "Error when submitting data to Karasuno Project Manager server."
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:146
+msgid "Export"
+msgstr "Export"
+
+#: app/Views/notification.php:188 app/Services/UploadService.php:23
+msgid "File upload failed"
+msgstr "File upload failed"
+
+#: app/Hooks/Handlers/FluentCrmIntegration.php:18
+#: app/Hooks/Handlers/AdminMenuHandler.php:28
+#: app/Hooks/Handlers/AdminMenuHandler.php:48
+#: app/Hooks/Handlers/AdminMenuHandler.php:49
+#: app/Hooks/Handlers/AdminMenuHandler.php:78
+#: app/Hooks/Handlers/AdminMenuHandler.php:79
+#: app/Hooks/Handlers/AdminMenuHandler.php:88
+#: app/Hooks/Handlers/AdminMenuHandler.php:89
+msgid "Karasuno Project Manager"
+msgstr "Karasuno Project Manager"
+
+msgid "Karasuno Project Manager - Project Management Tool"
+msgstr "Karasuno Project Manager - Project Management Tool"
+
+#: app/Http/Controllers/OptionsController.php:295
+msgid "Karasuno Project Manager admin added"
+msgstr "Karasuno Project Manager admin added"
+
+#: app/Services/Intergrations/FluentFormIntegration/Bootstrap.php:446
+#: app/Http/Controllers/OptionsController.php:618
+msgid "Fluent Forms"
+msgstr "Fluent Forms"
+
+#: app/Services/InstallService.php:25
+#: app/Http/Controllers/OptionsController.php:731
+msgid "Fluent Plugin"
+msgstr "Fluent Plugin"
+
+#: app/Http/Controllers/OptionsController.php:639
+msgid "Fluent SMTP"
+msgstr "Fluent SMTP"
+
+#: app/Http/Controllers/OptionsController.php:628
+msgid "Fluent Support"
+msgstr "Fluent Support"
+
+#: app/Hooks/Handlers/FluentCrmIntegration.php:16
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:25
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:26
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedBoardTrigger.php:25
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedTaskTrigger.php:26
+msgid "Karasuno Project Manager"
+msgstr "Karasuno Project Manager"
+
+#: app/Http/Controllers/OptionsController.php:608
+msgid "FluentCRM"
+msgstr "FluentCRM"
+
+#: app/Http/Controllers/OptionsController.php:614
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:57
+msgid "From stage"
+msgstr "From stage"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:235
+msgid "Frontend Portal"
+msgstr "Frontend Portal"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:217
+msgid "Get Pro"
+msgstr "Get Pro"
+
+#: app/Views/emails/daily.php:9
+msgid "Good Morning"
+msgstr "Good Morning"
+
+#: app/Hooks/Handlers/NotificationHandler.php:150
+msgid "has added you as an assignee."
+msgstr "has added you as an assignee."
+
+#: app/Hooks/Handlers/ScheduleHandler.php:442
+#, php-format
+msgid "has archived %1$s task of board %2$s"
+msgstr "has archived %1$s task of board %2$s"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:218
+#: app/Hooks/Handlers/ScheduleHandler.php:195
+#, php-format
+msgid "has assigned you to task %1$s on %2$s board."
+msgstr "has assigned you to task %1$s on %2$s board."
+
+#: app/Hooks/Handlers/ScheduleHandler.php:341
+#, php-format
+msgid "has moved %1$s task to <strong>%2$s</strong> stage of board %3$s"
+msgstr "has moved %1$s task to <strong>%2$s</strong> stage of board %3$s"
+
+#: app/Hooks/Handlers/NotificationHandler.php:160
+msgid "has removed you as an assignee."
+msgstr "has removed you as an assignee."
+
+#: app/Hooks/Handlers/ScheduleHandler.php:294
+#: app/Hooks/Handlers/ScheduleHandler.php:271
+#, php-format
+msgid "has removed you from task %1$s on the board %2$s"
+msgstr "has removed you from task %1$s on the board %2$s"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:392
+#: app/Views/emails/subtask-reminder.php:37
+#, php-format
+msgid "Hey %s,"
+msgstr "Hey %s,"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:453
+msgid "High"
+msgstr "High"
+
+msgid "https://karasunoprojectmanager.com"
+msgstr "https://karasunoprojectmanager.com"
+
+#: app/Http/Controllers/TaskController.php:608
+#: app/Http/Controllers/TaskController.php:666
+msgid "Image has been uploaded"
+msgstr "Image has been uploaded"
+
+#: app/Http/Controllers/BoardController.php:1014
+msgid "Import successfully"
+msgstr "Import successfully"
+
+#: app/Http/Controllers/OptionsController.php:623
+msgid "Install Fluent Forms"
+msgstr "Install Fluent Forms"
+
+#: app/Http/Controllers/OptionsController.php:644
+msgid "Install Fluent SMTP"
+msgstr "Install Fluent SMTP"
+
+#: app/Http/Controllers/OptionsController.php:634
+msgid "Install Fluent Support"
+msgstr "Install Fluent Support"
+
+#: app/Http/Controllers/OptionsController.php:613
+msgid "Install FluentCRM"
+msgstr "Install FluentCRM"
+
+#: app/Http/Controllers/TaskController.php:501
+msgid "Invalid Board"
+msgstr "Invalid Board"
+
+#: app/Http/Controllers/TaskController.php:799
+msgid "Invalid data format"
+msgstr "Invalid data format"
+
+#: app/Http/Controllers/OptionsController.php:726
+msgid "Invalid plugin"
+msgstr "Invalid plugin"
+
+#: app/Http/Controllers/TaskController.php:424
+#, php-format
+msgid "Invalid property: %s"
+msgstr "Invalid property: %s"
+
+#: app/Services/StageService.php:408 app/Services/UserService.php:286
+msgid "Invalid sort or orderBy parameter"
+msgstr "Invalid sort or orderBy parameter"
+
+#: app/Http/Controllers/TaskController.php:494
+msgid "Invalid Stage"
+msgstr "Invalid Stage"
+
+#: app/Http/Controllers/BoardController.php:925
+msgid "Invalid stage IDs provided"
+msgstr "Invalid stage IDs provided"
+
+#: app/Http/Controllers/OptionsController.php:576
+msgid "Invalid view type"
+msgstr "Invalid view type"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:132
+msgid "Keeping it blank will select priority to low"
+msgstr "Keeping it blank will select priority to low"
+
+#: app/Http/Controllers/LabelController.php:83
+msgid "Label has been added"
+msgstr "Label has been added"
+
+#: app/Http/Controllers/LabelController.php:60
+msgid "Label has been created"
+msgstr "Label has been created"
+
+#: app/Http/Controllers/LabelController.php:110
+#: app/Http/Controllers/LabelController.php:123
+msgid "Label has been deleted"
+msgstr "Label has been deleted"
+
+#: app/Http/Controllers/LabelController.php:143
+msgid "Label has been updated"
+msgstr "Label has been updated"
+
+#: app/Models/Task.php:715
+msgid "Labels"
+msgstr "Labels"
+
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:59
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:71
+msgid "Leave empty to target any stage of this board"
+msgstr "Leave empty to target any stage of this board"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:85
+#: app/Hooks/Handlers/AdminMenuHandler.php:451
+msgid "Low"
+msgstr "Low"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:452
+msgid "Medium"
+msgstr "Medium"
+
+#: app/Http/Controllers/BoardController.php:678
+msgid "Member added successfully"
+msgstr "Member added successfully"
+
+#: app/Http/Controllers/OptionsController.php:205
+msgid "Member has been set super admin successfully!"
+msgstr "Member has been set super admin successfully!"
+
+#: app/Http/Controllers/BoardController.php:661
+msgid "Member removed successfully"
+msgstr "Member removed successfully"
+
+#: app/Http/Controllers/OptionsController.php:330
+msgid "Members added to boards"
+msgstr "Members added to boards"
+
+#: app/Http/Controllers/TaskController.php:719
+msgid "Mentioned"
+msgstr "Mentioned"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:142
+#, php-format
+msgid "mentioned you in a comment on %1$s on %2$s board."
+msgstr "mentioned you in a comment on %1$s on %2$s board."
+
+#: app/Hooks/Handlers/NotificationHandler.php:137
+#, php-format
+msgid "moved %1$s task to %2$s board."
+msgstr "moved %1$s task to %2$s board."
+
+#: app/Hooks/Handlers/ScheduleHandler.php:61
+#: app/Hooks/Handlers/ScheduleHandler.php:62
+msgid "New comment has been added on task"
+msgstr "New comment has been added on task"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:74
+msgid "New Reply on Your Task Comment"
+msgstr "New Reply on Your Task Comment"
+
+#: app/Http/Controllers/NotificationController.php:103
+msgid "Notification is updated"
+msgstr "Notification is updated"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:83
+msgid "Notification Settings"
+msgstr "Notification Settings"
+
+#: app/Http/Controllers/OptionsController.php:346
+msgid "Notification settings are updated"
+msgstr "Notification settings are updated"
+
+#: app/Http/Controllers/BoardController.php:319
+msgid "Onboarding skipped successfully"
+msgstr "Onboarding skipped successfully"
+
+#: app/Http/Controllers/BoardController.php:933
+msgid "One or both stages do not exist or do not belong to this board"
+msgstr "One or both stages do not exist or do not belong to this board"
+
+#: app/Http/Controllers/TaskController.php:731
+msgid "Others"
+msgstr "Others"
+
+#: app/Http/Controllers/TaskController.php:713
+msgid "Overdue"
+msgstr "Overdue"
+
+#: app/Models/Task.php:643
+msgid "Parent Task"
+msgstr "Parent Task"
+
+#: app/Models/Task.php:646
+msgid "Parent Task ID of the subtask. Example: 1"
+msgstr "Parent Task ID of the subtask. Example: 1"
+
+#: app/Views/emails/subtask-reminder.php:56
+msgid "Parent Task:"
+msgstr "Parent Task:"
+
+#: app/Http/Controllers/OptionsController.php:744
+msgid "Plugin is being installed"
+msgstr "Plugin is being installed"
+
+#: app/Models/Task.php:622
+msgid "Position"
+msgstr "Position"
+
+#: app/Views/emails/template.php:24 app/Views/emails/comment-added.php:31
+msgid "Powered By"
+msgstr "Powered By"
+
+#: app/Models/Task.php:615 app/Models/Task.php:661
+#: app/Hooks/Handlers/FluentCrmIntegration.php:171
+msgid "Priority"
+msgstr "Priority"
+
+#: app/Models/Task.php:664
+msgid "Priority of the task (low | medium | high). Example: \\\"medium\\\" "
+msgstr "Priority of the task (low | medium | high). Example: \\\"medium\\\" "
+
+#: app/Http/Controllers/CommentController.php:313
+msgid "private"
+msgstr "private"
+
+#: app/Views/admin/menu.php:11
+msgid "Pro"
+msgstr "Pro"
+
+#: app/Http/Controllers/CommentController.php:313
+msgid "public"
+msgstr "public"
+
+#: app/Http/Controllers/OptionsController.php:646
+msgid "Reliable email delivery with SMTP"
+msgstr "Reliable email delivery with SMTP"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:68
+#, php-format
+msgid "replied on your comment on %1$s on %2$s board."
+msgstr "replied on your comment on %1$s on %2$s board."
+
+#: app/Http/Controllers/CommentController.php:235
+msgid "Reply has been deleted"
+msgstr "Reply has been deleted"
+
+#: app/Http/Controllers/CommentController.php:222
+msgid "Reply has been updated"
+msgstr "Reply has been updated"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:119
+#: app/Hooks/Handlers/AdminMenuHandler.php:120
+#: app/Hooks/Handlers/AdminMenuHandler.php:200
+msgid "Reports"
+msgstr "Reports"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:139
+msgid "Restore Board"
+msgstr "Restore Board"
+
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedBoardTrigger.php:54
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedTaskTrigger.php:55
+msgid "Run When"
+msgstr "Run When"
+
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:51
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:52
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedBoardTrigger.php:50
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedBoardTrigger.php:51
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedTaskTrigger.php:51
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedTaskTrigger.php:52
+msgid "Select Board"
+msgstr "Select Board"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:46
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:47
+msgid "Select Board & It's stage"
+msgstr "Select Board & It's stage"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:130
+msgid "Select Priority"
+msgstr "Select Priority"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:71
+msgid "Select Task Template"
+msgstr "Select Task Template"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:72
+msgid "Select Template"
+msgstr "Select Template"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:41
+msgid "Select which Board & Stage where task will be created"
+msgstr "Select which Board & Stage where task will be created"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:108
+#: app/Hooks/Handlers/AdminMenuHandler.php:128
+#: app/Hooks/Handlers/AdminMenuHandler.php:129
+#: app/Hooks/Handlers/AdminMenuHandler.php:209
+msgid "Settings"
+msgstr "Settings"
+
+#: app/Http/Controllers/OptionsController.php:700
+#: app/Http/Controllers/OptionsController.php:945
+msgid "Settings are saved"
+msgstr "Settings are saved"
+
+#: app/Models/Task.php:610
+msgid "Slug"
+msgstr "Slug"
+
+#: app/Http/Controllers/OptionsController.php:709
+msgid "Sorry! you do not have permission to install plugin"
+msgstr "Sorry! you do not have permission to install plugin"
+
+#: app/Hooks/Handlers/ExternalPages.php:74 app/Models/Task.php:621
+#: app/Models/Task.php:679
+msgid "Source"
+msgstr "Source"
+
+#: app/Models/Task.php:685
+msgid "Source Id"
+msgstr "Source Id"
+
+#: app/Models/Task.php:619 app/Models/Task.php:637
+#: app/Hooks/Handlers/FluentCrmIntegration.php:168
+msgid "Stage"
+msgstr "Stage"
+
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:27
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:44
+msgid "Stage Changed"
+msgstr "Stage Changed"
+
+#: app/Services/TaskService.php:39
+msgid "Stage doesn't exists"
+msgstr "Stage doesn't exists"
+
+#: app/Http/Controllers/BoardController.php:466
+msgid "Stage has been archived"
+msgstr "Stage has been archived"
+
+#: app/Http/Controllers/BoardController.php:915
+msgid "stage has been created"
+msgstr "stage has been created"
+
+#: app/Http/Controllers/BoardController.php:484
+msgid "Stage has been restored"
+msgstr "Stage has been restored"
+
+#: app/Http/Controllers/StageController.php:29
+#: app/Http/Controllers/StageController.php:104
+msgid "Stage has been updated"
+msgstr "Stage has been updated"
+
+#: app/Views/emails/subtask-reminder.php:67
+msgid "Stage:"
+msgstr "Stage:"
+
+#: app/Http/Controllers/BoardController.php:498
+msgid "Stages Reordered"
+msgstr "Stages Reordered"
+
+#: app/Models/Task.php:617 app/Models/Task.php:673
+#: app/Hooks/Handlers/FluentCrmIntegration.php:169
+msgid "Start Date"
+msgstr "Start Date"
+
+#: app/Models/Task.php:612 app/Models/Task.php:649
+msgid "Status"
+msgstr "Status"
+
+#: app/Views/emails/subtask-reminder.php:46
+msgid "Subtask Details:"
+msgstr "Subtask Details:"
+
+#: app/Views/emails/subtask-reminder.php:50
+msgid "Subtask:"
+msgstr "Subtask:"
+
+#: app/Models/Task.php:623
+msgid "Subtasks"
+msgstr "Subtasks"
+
+#: app/Http/Controllers/WebhookController.php:194
+msgid "Successfully Created the Outgoing WebHook"
+msgstr "Successfully Created the Outgoing WebHook"
+
+#: app/Http/Controllers/WebhookController.php:61
+msgid "Successfully Created the WebHook"
+msgstr "Successfully Created the WebHook"
+
+#: app/Http/Controllers/WebhookController.php:273
+msgid "Successfully deleted the outgoing webhook"
+msgstr "Successfully deleted the outgoing webhook"
+
+#: app/Http/Controllers/WebhookController.php:81
+msgid "Successfully deleted the webhook"
+msgstr "Successfully deleted the webhook"
+
+#: app/Http/Controllers/WebhookController.php:251
+msgid "Successfully updated the outgoing webhook"
+msgstr "Successfully updated the outgoing webhook"
+
+#: app/Http/Controllers/WebhookController.php:71
+msgid "Successfully updated the webhook"
+msgstr "Successfully updated the webhook"
+
+#: app/Views/notification.php:192
+msgid "support@karasunoprojectmanager.com"
+msgstr "support@karasunoprojectmanager.com"
+
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:69
+msgid "Target stage"
+msgstr "Target stage"
+
+#: app/Http/Controllers/TaskController.php:337
+msgid "Task cover photo has been updated"
+msgstr "Task cover photo has been updated"
+
+#: app/Http/Controllers/TaskController.php:686
+msgid "Task Cover removed successfully"
+msgstr "Task Cover removed successfully"
+
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:54
+msgid "Task Create Type"
+msgstr "Task Create Type"
+
+#: app/Views/emails/subtask-reminder.php:46
+msgid "Task Details:"
+msgstr "Task Details:"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:396
+#: app/Hooks/Handlers/ScheduleHandler.php:405
+msgid "Task due date has been changed"
+msgstr "Task due date has been changed"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:445
+#: app/Hooks/Handlers/ScheduleHandler.php:454
+msgid "Task has been archived"
+msgstr "Task has been archived"
+
+#: app/Http/Controllers/TaskController.php:880
+msgid "Task has been cloned successfully"
+msgstr "Task has been cloned successfully"
+
+#: app/Http/Controllers/TaskController.php:629
+msgid "Task has been created"
+msgstr "Task has been created"
+
+#: app/Http/Controllers/TaskController.php:362
+msgid "Task has been deleted"
+msgstr "Task has been deleted"
+
+#: app/Http/Controllers/TaskController.php:169
+msgid "Task has been successfully created"
+msgstr "Task has been successfully created"
+
+#: app/Http/Controllers/TaskController.php:296
+#: app/Http/Controllers/TaskController.php:532
+msgid "Task has been updated"
+msgstr "Task has been updated"
+
+#: app/Http/Controllers/TaskController.php:190
+msgid "Task not found"
+msgstr "Task not found"
+
+#: app/Views/emails/daily.php:29
+msgid "task of board"
+msgstr "task of board"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:346
+#: app/Hooks/Handlers/ScheduleHandler.php:355
+msgid "Task stage has been changed"
+msgstr "Task stage has been changed"
+
+#: app/Http/Controllers/TaskController.php:346
+msgid "Task status has been updated"
+msgstr "Task status has been updated"
+
+#: app/Models/Task.php:609 app/Hooks/Handlers/FluentCrmIntegration.php:167
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:83
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:84
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:96
+#: app/Services/Intergrations/FluentCRM/Automations/TaskCreateAction.php:97
+msgid "Task Title"
+msgstr "Task Title"
+
+#: app/Views/emails/subtask-reminder.php:50
+msgid "Task:"
+msgstr "Task:"
+
+#: app/Views/emails/daily.php:15
+msgid "Tasks Due Today:"
+msgstr "Tasks Due Today:"
+
+#: app/Http/Controllers/StageController.php:65
+msgid "Tasks has been sorted"
+msgstr "Tasks has been sorted"
+
+#: app/Http/Controllers/BoardController.php:949
+msgid "Tasks have been archived"
+msgstr "Tasks have been archived"
+
+#: app/Http/Controllers/BoardController.php:939
+msgid "Tasks have been moved"
+msgstr "Tasks have been moved"
+
+#: app/Hooks/Handlers/AdminMenuHandler.php:525
+#, php-format
+msgid "Thank you for using <a href=\\\"%s\\\">Karasuno Project Manager</a>"
+msgstr "Thank you for using <a href=\\\"%s\\\">Karasuno Project Manager</a>"
+
+#: app/Http/Controllers/BoardController.php:1163
+msgid "The Board has been pinned"
+msgstr "The Board has been pinned"
+
+#: app/Models/Task.php:670 app/Models/Task.php:700
+#: app/Http/Controllers/CommentController.php:275
+msgid "The file must be a image type."
+msgstr "The file must be a image type."
+
+#: app/Models/Task.php:694
+msgid "The ID of the associated FluentCRM contact. Example: 6465"
+msgstr "The ID of the associated FluentCRM contact. Example: 6465"
+
+#: app/Models/Task.php:688
+msgid "The source Id of the task (if any). Example: \\\"bcy664fh177\\\""
+msgstr "The source Id of the task (if any). Example: \\\"bcy664fh177\\\""
+
+#: app/Models/Task.php:682
+msgid "The source of the task. Example: \\\"jira\\\""
+msgstr "The source of the task. Example: \\\"jira\\\""
+
+#: app/Http/Controllers/BoardController.php:760
+msgid "The stage is made admin only!"
+msgstr "The stage is made admin only!"
+
+#: app/Http/Controllers/BoardController.php:754
+msgid "The stage is made public!"
+msgstr "The stage is made public!"
+
+#: app/Models/Task.php:640 app/Models/Task.php:676 app/Models/Task.php:652
+msgid "The status of the task (open | closed). Example: \\\"closed\\\""
+msgstr "The status of the task (open | closed). Example: \\\"closed\\\""
+
+#: app/Http/Controllers/OptionsController.php:645
+#: app/Views/emails/subtask-reminder.php:33
+msgid "there"
+msgstr "there"
+
+#: app/Http/Controllers/CommentController.php:314
+#, php-format
+msgid "This comment is now %s"
+msgstr "This comment is now %s"
+
+#: app/Http/Controllers/OptionsController.php:670
+msgid "This feature is only available in Karasuno Project Manager Pro"
+msgstr "This feature is only available in Karasuno Project Manager Pro"
+
+#: app/Http/Controllers/OptionsController.php:925
+msgid "This feature is only available in Karasuno Project Manager Pro. Please upgrade."
+msgstr "This feature is only available in Karasuno Project Manager Pro. Please upgrade."
+
+#: app/Services/Intergrations/FluentCRM/Automations/StageChangedTrigger.php:28
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedBoardTrigger.php:27
+msgid "This will run when a contact will be added to a board"
+msgstr "This will run when a contact will be added to a board"
+
+#: app/Services/Intergrations/FluentCRM/Automations/ContactAddedTaskTrigger.php:28
+msgid "This will run when a contact will be added to a task"
+msgstr "This will run when a contact will be added to a task"
+
+#: app/Models/Task.php:631
+msgid "Title"
+msgstr "Title"
+
+#: app/Models/Task.php:634
+msgid "Title of the task."
+msgstr "Title of the task."
+
+#: app/Models/Task.php:613
+msgid "Type"
+msgstr "Type"
+
+#: app/Http/Controllers/CommentController.php:161
+#: app/Http/Controllers/CommentController.php:216
+#: app/Http/Controllers/CommentController.php:304
+msgid "Unauthorized Action"
+msgstr "Unauthorized Action"
+
+#: app/Http/Controllers/TaskController.php:707
+msgid "Upcoming"
+msgstr "Upcoming"
+
+#: app/Http/Controllers/BoardController.php:672
+msgid "User already a member"
+msgstr "User already a member"
+
+#: app/Http/Controllers/OptionsController.php:219
+msgid "User has been removed as super admin successfully!"
+msgstr "User has been removed as super admin successfully!"
+
+#: app/Http/Controllers/OptionsController.php:259
+msgid "User removed as super admin"
+msgstr "User removed as super admin"
+
+#: app/Http/Controllers/OptionsController.php:279
+msgid "User Removed from Board successfully!"
+msgstr "User Removed from Board successfully!"
+
+#: app/Views/emails/subtask-reminder.php:92
+msgid "View Subtask"
+msgstr "View Subtask"
+
+#: app/Views/emails/subtask-reminder.php:92
+msgid "View Task"
+msgstr "View Task"
+
+#: app/Views/notification.php:177
+msgid "We are here for you"
+msgstr "We are here for you"
+
+#: app/Hooks/Handlers/BoardMenuHandler.php:118
+msgid "Webhooks"
+msgstr "Webhooks"
+
+#: app/Http/Controllers/OptionsController.php:635
+msgid "WPManageNinja"
+msgstr "WPManageNinja"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:147
+#: app/Hooks/Handlers/ScheduleHandler.php:156
+msgid "You are mentioned in a comment"
+msgstr "You are mentioned in a comment"
+
+#: app/Http/Controllers/OptionsController.php:372
+msgid "You do not have permission to access this route"
+msgstr "You do not have permission to access this route"
+
+#: app/Http/Controllers/BoardController.php:976
+msgid "You do not have permission to duplicate board"
+msgstr "You do not have permission to duplicate board"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:222
+msgid "you have been assigned to subtask"
+msgstr "you have been assigned to subtask"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:231
+msgid "You have been assigned to task"
+msgstr "You have been assigned to task"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:199
+msgid "you have been assigned to task"
+msgstr "you have been assigned to task"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:298
+msgid "you have been removed from subtask"
+msgstr "you have been removed from subtask"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:304
+msgid "You have been removed from task"
+msgstr "You have been removed from task"
+
+#: app/Hooks/Handlers/ScheduleHandler.php:275
+msgid "you have been removed from task"
+msgstr "you have been removed from task"

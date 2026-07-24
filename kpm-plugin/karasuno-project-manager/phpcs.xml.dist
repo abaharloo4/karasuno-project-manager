@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<ruleset name="Karasuno Project Manager Standards">
+    <description>PHP CodeSniffer rules for Karasuno Project Manager plugin.</description>
+
+    <!-- Check all PHP files in directories -->
+    <file>./src</file>
+    <file>./includes</file>
+    <file>./karasuno-project-manager.php</file>
+    <file>./uninstall.php</file>
+
+    <!-- Exclude paths -->
+    <exclude-pattern>*/vendor/*</exclude-pattern>
+    <exclude-pattern>*/frontend/*</exclude-pattern>
+    <exclude-pattern>*/assets/*</exclude-pattern>
+    <exclude-pattern>*/node_modules/*</exclude-pattern>
+
+    <!-- Show progress, colors, and sniff codes -->
+    <arg value="ps"/>
+    <arg name="colors"/>
+
+    <!-- PHP compatibility -->
+    <config name="testVersion" value="7.4-"/>
+
+    <!-- Use WordPress coding standards -->
+    <rule ref="WordPress-Core"/>
+    <rule ref="WordPress-Docs"/>
+    <rule ref="WordPress-Extra"/>
+
+    <!-- Allow custom rules or exclusions -->
+    <!-- Ignore naming conventions for PSR-12 OOP in src/ and includes/ (camelCase methods/PascalCase classes) -->
+    <rule ref="WordPress.NamingConventions.ValidVariableName">
+        <exclude-pattern>./src/*</exclude-pattern>
+        <exclude-pattern>./includes/*</exclude-pattern>
+    </rule>
+    <rule ref="WordPress.NamingConventions.ValidFunctionName">
+        <exclude-pattern>./src/*</exclude-pattern>
+        <exclude-pattern>./includes/*</exclude-pattern>
+    </rule>
+    <rule ref="WordPress.Files.FileName">
+        <exclude-pattern>./src/*</exclude-pattern>
+        <exclude-pattern>./includes/*</exclude-pattern>
+    </rule>
+</ruleset>

@@ -1,0 +1,575 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Karasuno Project Manager Pro\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-27 13:09+0330\n"
+"PO-Revision-Date: 2025-11-14 16:32+0330\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 2.2\n"
+"X-Loco-Version: 2.6.5; wp-6.6.1\n"
+"X-Domain: karasuno-project-manager-pro\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;__ngettext:1,2;_n:1,2;__ngettext_noop:1,2;_n_noop:1,2;_c,_nc:4c,1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;_nx_noop:4c,1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: app/Hooks/Handlers\n"
+
+#: app/Http/Controllers/AttachmentController.php:29
+msgid "Task attachment has been deleted"
+msgstr "پیوست وظیفه حذف شده است"
+
+#: app/Http/Controllers/AttachmentController.php:44
+msgid "Task attachment has been updated"
+msgstr "پیوست وظیفه به‌روزرسانی شده است"
+
+#: app/Http/Controllers/AttachmentController.php:73
+msgid "Attachment has been added to task"
+msgstr "پیوست به وظیفه اضافه شد"
+
+#: app/Http/Controllers/AttachmentController.php:98
+msgid "Task attachment has been added"
+msgstr "پیوست وظیفه اضافه شده است"
+
+#: app/Http/Controllers/BoardUserController.php:58
+msgid "Selected users has been added as admin"
+msgstr "کاربران انتخاب شده به عنوان مدیر اضافه شدند"
+
+#: app/Http/Controllers/BoardUserController.php:90
+msgid "Selected user has been deleted from admin access. Please check individual board accesses."
+msgstr "کاربر انتخاب شده از دسترسی مدیریت حذف شده است. لطفاً دسترسی‌های تک تک تالارها را بررسی کنید."
+
+#: app/Http/Controllers/BoardUserController.php:113
+msgid "Selected user has been added to selected boards"
+msgstr "کاربر انتخاب شده به بوردهای منتخب اضافه شد"
+
+#: app/Http/Controllers/BoardUserController.php:144
+msgid "Selected users has been added to selected boards"
+msgstr "کاربران منتخب به بردها منتخب اضافه شده‌اند"
+
+#: app/Http/Controllers/BoardUserController.php:192
+msgid "User roles has been synced successfully."
+msgstr "نقش‌های کاربری با موفقیت همگام‌سازی شدند."
+
+#: app/Http/Controllers/BoardUserController.php:217
+msgid "User has been removed from all boards."
+msgstr "کاربر از تمام بوردها حذف شد."
+
+#: app/Http/Controllers/BoardUserController.php:226
+#: app/Http/Controllers/BoardUserController.php:239
+#: app/Http/Controllers/BoardUserController.php:251
+#: app/Http/Controllers/BoardUserController.php:264
+msgid "Role updated successfully"
+msgstr "نقش با موفقیت به روز شد."
+
+#: app/Http/Controllers/CsvController.php:32
+msgid "The file must be a valid CSV."
+msgstr "فایل باید یک CSV معتبر باشد."
+
+#: app/Http/Controllers/CsvController.php:57
+msgid "Looks like your csv has same name header multiple times. Please fix your csv first and remove any duplicate header column"
+msgstr "به نظر می‌رسد که فایل CSV شما چندین بار عنوان یکسانی دارد. لطفاً ابتدا CSV خود را اصلاح کنید و ستون‌های تکراری عنوان را حذف کنید."
+
+#: app/Http/Controllers/CsvController.php:182
+msgid "No valid rows found to import. Please check your csv and try again."
+msgstr "هیچ ردیف معتبری برای وارد کردن یافت نشد. لطفاً فایل csv خود را بررسی کرده و دوباره امتحان کنید."
+
+#: app/Http/Controllers/CsvController.php:187
+msgid "Board has been imported successfully!"
+msgstr "برد با موفقیت وارد شد"
+
+#: app/Http/Controllers/CsvController.php:223
+msgid "Board has been imported successfully"
+msgstr "برد با موفقیت وارد شد"
+
+#: app/Http/Controllers/CustomFieldController.php:35
+msgid "Custom Field with that title and type already exists"
+msgstr "فیلد سفارشی با آن عنوان و نوع از قبل وجود دارد"
+
+#: app/Http/Controllers/CustomFieldController.php:41
+msgid "Custom field has been successfully created"
+msgstr "فیلد با موفقیت ایجاد شد."
+
+#: app/Http/Controllers/CustomFieldController.php:57
+msgid "Custom field has been updated successfully"
+msgstr "فیلد سفارشی با موفقیت به‌روزرسانی شد"
+
+#: app/Http/Controllers/CustomFieldController.php:67
+msgid "Custom field has been deleted successfully"
+msgstr "فیلد سفارشی با موفقیت حذف شد"
+
+#: app/Http/Controllers/CustomFieldController.php:109
+msgid "Custom field position has been updated successfully"
+msgstr "موقعیت فیلد سفارشی با موفقیت به‌روزرسانی شد"
+
+#: app/Http/Controllers/FolderController.php:28
+msgid "Folder has been created"
+msgstr "پوشه ایجاد شده است"
+
+#: app/Http/Controllers/FolderController.php:72
+msgid "Added to folder successfully!"
+msgstr "با موفقیت به پوشه اضافه شد!"
+
+#: app/Http/Controllers/FolderController.php:86
+msgid "Removed from folder successfully!"
+msgstr "با موفقیت از پوشه حذف شد!"
+
+#: app/Http/Controllers/FolderController.php:95
+msgid "Folder updated successfully"
+msgstr "پوشه با موفقیت به‌روزرسانی شد"
+
+#: app/Http/Controllers/FolderController.php:105
+msgid "Folder deleted successfully."
+msgstr "پوشه با موفقیت حذف شد."
+
+#: app/Http/Controllers/ImportController.php:66
+msgid "Invalid JSON."
+msgstr "JSON نامعتبر."
+
+#: app/Http/Controllers/ImportController.php:75
+msgid "Processed and Imported successfully"
+msgstr "پردازش با موفقیت انجام شد"
+
+#: app/Http/Controllers/LicenseController.php:39
+msgid "Your license key has been successfully updated"
+msgstr "کلید مجوز شما با موفقیت به روز شد"
+
+#: app/Http/Controllers/LicenseController.php:57
+msgid "Your license key has been successfully deactivated"
+msgstr "کلید مجوز شما با موفقیت غیرفعال شد"
+
+#: app/Http/Controllers/ProAdminController.php:135
+msgid "Storage settings has been updated successfully"
+msgstr "تنظیمات ذخیره‌سازی با موفقیت به‌روزرسانی شد"
+
+#: app/Http/Controllers/ProBoardController.php:50
+#, php-format
+msgid "%s board has been created"
+msgstr "بورد %s ایجاد شده است"
+
+#: app/Http/Controllers/ProBoardController.php:77
+msgid "You do not have permission to invite users to this board."
+msgstr "شما اجازه دعوت از کاربران به این بُرد را ندارید."
+
+#: app/Http/Controllers/ProBoardController.php:87
+msgid "Already a wordpress member"
+msgstr "قبلاً عضو وردپرس هستم"
+
+#: app/Http/Controllers/ProBoardController.php:92
+msgid "Invitation sent successfully!"
+msgstr "دعوت‌نامه با موفقیت ارسال شد"
+
+#: app/Http/Controllers/ProBoardController.php:122
+msgid "Invitation deleted successfully!"
+msgstr "دعوتنامه با موفقیت حذف شد!"
+
+#: app/Http/Controllers/ProBoardController.php:138
+#: app/Http/Controllers/ProBoardController.php:251
+msgid "Stage updated successfully"
+msgstr "مرحله با موفقیت به‌روزرسانی شد"
+
+#: app/Http/Controllers/ProBoardController.php:228
+msgid "Task has been successfully created"
+msgstr "با موفقیت ایجاد شده است"
+
+#: app/Http/Controllers/ProTaskController.php:62
+msgid "Repeat task created successfully"
+msgstr "تکرار وظیفه ایجاد شده با موفقیت انجام شد"
+
+#: app/Http/Controllers/ProTaskController.php:71
+msgid "Repeat task update successfully"
+msgstr "به‌روزرسانی وظیفه تکراری با موفقیت انجام شد"
+
+#: app/Http/Controllers/ProTaskController.php:107
+msgid "Task repeat stopped successfully"
+msgstr "تکرار وظیفه با موفقیت متوقف شد"
+
+#: app/Http/Controllers/SubtaskController.php:48
+msgid "Uncategorized"
+msgstr "دسته بندی نشده"
+
+#: app/Http/Controllers/SubtaskController.php:59
+#: app/Http/Controllers/SubtaskController.php:68
+msgid "Subtask Group 1"
+msgstr "گروه فرعی ۱"
+
+#: app/Http/Controllers/SubtaskController.php:101
+msgid "New Subtask group has been added"
+msgstr "گروه زیروظیفه جدید اضافه شده است"
+
+#: app/Http/Controllers/SubtaskController.php:120
+msgid "Subtask group title has been added"
+msgstr "عنوان گروه زیروظیفه اضافه شده است"
+
+#: app/Http/Controllers/SubtaskController.php:135
+msgid "Subtask group has been deleted"
+msgstr "گروه زیروظیفه حذف شده است"
+
+#: app/Http/Controllers/SubtaskController.php:156
+msgid "Subtask has been added"
+msgstr "زیروظیفه اضافه شد"
+
+#: app/Http/Controllers/SubtaskController.php:184
+msgid "Task has been deleted"
+msgstr "این وظیفه حذف شده است"
+
+#: app/Http/Controllers/SubtaskController.php:231
+msgid "Subtask has been moved"
+msgstr "زیروظیفه منتقل شده است"
+
+#: app/Http/Controllers/SubtaskController.php:284
+msgid "Task has been converted to subtask"
+msgstr "وظیفه به زیروظیفه تبدیل شده است"
+
+#: app/Http/Controllers/SubtaskController.php:299
+msgid "Subtask has been cloned successfully"
+msgstr "زیروظیفه با موفقیت کپی شد"
+
+#: app/Modules/TimeTracking/Controllers/TimeTrackController.php:31
+msgid "Estimated time has been updated"
+msgstr "زمان تخمینی به‌روزرسانی شد"
+
+#: app/Modules/TimeTracking/Controllers/TimeTrackController.php:44
+msgid "Time track not found"
+msgstr "زمان پیگیری پیدا نشد"
+
+#: app/Modules/TimeTracking/Controllers/TimeTrackController.php:52
+msgid "Selected time track has been deleted"
+msgstr "مسیر زمانی انتخاب شده حذف شده است"
+
+#: app/Modules/TimeTracking/Controllers/TimeTrackController.php:82
+msgid "Please provide valid hours and minutes"
+msgstr "لطفا ساعت و دقیقه معتبر ارائه دهید"
+
+#: app/Modules/TimeTracking/Controllers/TimeTrackController.php:104
+msgid "You have successfully submitted your working time"
+msgstr "شما با موفقیت زمان کاری خود را ارسال کردید"
+
+#: app/Modules/TimeTracking/Controllers/TimeTrackController.php:140
+msgid "Selected Time-track has been updated"
+msgstr "مسیر زمانی انتخاب شده به‌روزرسانی شده است"
+
+#: app/Services/AttachmentService.php:18
+msgid "Task doesn't exist"
+msgstr "وظیفه وجود ندارد"
+
+#: app/Services/TransStrings.php
+msgid "Add Attachment"
+msgstr "افزودن پیوست"
+
+#: app/Services/TransStrings.php
+msgid "Attachment"
+msgstr "پیوست"
+
+#: app/Services/TransStrings.php
+msgid "Attachments"
+msgstr "پیوست‌ها"
+
+#: app/Services/TransStrings.php
+msgid "Choose a file or drag & drop it here."
+msgstr "انتخاب فایل یا کشیدن و رها کردن اینجا"
+
+#: app/Services/TransStrings.php
+msgid "Paste a link"
+msgstr "چسباندن لینک"
+
+#: app/Services/TransStrings.php
+msgid "Text to display"
+msgstr "متن نمایش"
+
+#: app/Services/TransStrings.php
+msgid "Add link"
+msgstr "افزودن لینک"
+
+#: app/Services/TransStrings.php
+msgid "Import From"
+msgstr "واردات از"
+
+#: app/Services/TransStrings.php
+msgid "Card"
+msgstr "کارت"
+
+#: app/Services/TransStrings.php
+msgid "List"
+msgstr "لیست"
+
+#: app/Services/TransStrings.php
+msgid "My Boards"
+msgstr "تخته‌های من"
+
+#: app/Services/TransStrings.php
+msgid "No folders"
+msgstr "هیچ پوشه‌ای وجود ندارد"
+
+#: app/Services/TransStrings.php
+msgid "No folders yet"
+msgstr "هنوز پوشه‌ای وجود ندارد"
+
+#: app/Services/TransStrings.php
+msgid "Recently Opened"
+msgstr "اخیراً باز شده"
+
+#: app/Services/TransStrings.php
+msgid "My Tasks"
+msgstr "وظایف من"
+
+#: app/Services/TransStrings.php
+msgid "Configure Tabs"
+msgstr "پیکربندی تب‌ها"
+
+#: app/Services/TransStrings.php
+msgid "Incoming Webhook Settings"
+msgstr "تنظیمات وب‌هوک ورودی"
+
+#: app/Services/TransStrings.php
+msgid "Outgoing Webhook Settings"
+msgstr "تنظیمات وب‌هوک خروجی"
+
+#: app/Services/TransStrings.php
+msgid "Incoming Webhooks"
+msgstr "وب‌هوک‌های ورودی"
+
+#: app/Services/TransStrings.php
+msgid "Outgoing Webhooks"
+msgstr "وب‌هوک‌های خروجی"
+
+#: app/Services/TransStrings.php
+msgid "Actions"
+msgstr "عملیات"
+
+#: app/Services/TransStrings.php
+msgid "Smart URL"
+msgstr "آدرس هوشمند"
+
+#: app/Services/TransStrings.php
+msgid "Triggered Events"
+msgstr "رویدادهای فعال شده"
+
+#: app/Services/TransStrings.php
+msgid "Payload URL"
+msgstr "آدرس Payload"
+
+#: app/Services/TransStrings.php
+msgid "Name"
+msgstr "نام"
+
+#: app/Services/TransStrings.php
+msgid "Business Name"
+msgstr "نام کسب‌وکار"
+
+#: app/Services/TransStrings.php
+msgid "Business Address"
+msgstr "آدرس کسب‌وکار"
+
+#: app/Services/TransStrings.php
+msgid "Business Logo"
+msgstr "لوگوی کسب‌وکار"
+
+#: app/Services/TransStrings.php
+msgid "Daily Reminder"
+msgstr "یادآوری روزانه"
+
+#: app/Services/TransStrings.php
+msgid "ON OFF"
+msgstr "روشن خاموش"
+
+#: app/Services/TransStrings.php
+msgid "Timezone:"
+msgstr "منطقه زمانی:"
+
+#: app/Services/TransStrings.php
+msgid "Task Priority Chart"
+msgstr "نمودار اولویت وظایف"
+
+#: app/Services/TransStrings.php
+msgid "Task Completion Chart"
+msgstr "نمودار تکمیل وظایف"
+
+#: app/Services/TransStrings.php
+msgid "Number of Tasks"
+msgstr "تعداد وظایف"
+
+#: app/Services/TransStrings.php
+msgid "High"
+msgstr "بالا"
+
+#: app/Services/TransStrings.php
+msgid "Medium"
+msgstr "متوسط"
+
+#: app/Services/TransStrings.php
+msgid "Low"
+msgstr "پایین"
+
+#: app/Services/TransStrings.php
+msgid "Completed"
+msgstr "تکمیل شده"
+
+#: app/Services/TransStrings.php
+msgid "Incomplete"
+msgstr "ناقص"
+
+#: app/Services/TransStrings.php
+msgid "Overdue"
+msgstr "معوق"
+
+#: app/Services/TransStrings.php
+msgid "Media Storage"
+msgstr "ذخیره‌سازی رسانه"
+
+#: app/Services/TransStrings.php
+msgid "Recurring Task"
+msgstr "وظیفه تکراری"
+
+#: app/Services/TransStrings.php
+msgid "Load Karasuno Project Manager in frontend"
+msgstr "بارگذاری Karasuno Project Manager در فرانت‌اند"
+
+#: app/Services/TransStrings.php
+msgid "Track time on tasks and get detailed reports"
+msgstr "ردیابی زمان روی وظایف و دریافت گزارش‌های تفصیلی"
+
+#: app/Services/TransStrings.php
+msgid "Plugins that will extend your Karasuno Project Manager Functionalities"
+msgstr "افزونه‌هایی که قابلیت‌های Karasuno Project Manager را گسترش می‌دهند"
+
+#: app/Services/TransStrings.php
+msgid "This name will be used in emails & public interfaces"
+msgstr "این نام در ایمیل‌ها و رابط‌های عمومی استفاده می‌شود"
+
+#: app/Services/TransStrings.php
+msgid "Address may appear in email footers for compliance"
+msgstr "آدرس ممکن است در پاورقی ایمیل‌ها برای رعایت قوانین نمایش داده شود"
+
+#: app/Services/TransStrings.php
+msgid "Logo may appear in emails & public pages"
+msgstr "لوگو ممکن است در ایمیل‌ها و صفحات عمومی نمایش داده شود"
+
+#: app/Services/TransStrings.php
+msgid "Reminder will be sent at the selected time based on the server timezone below"
+msgstr "یادآوری در زمان انتخاب شده بر اساس منطقه زمانی سرور زیر ارسال می‌شود"
+
+#: app/Services/TransStrings.php
+msgid "Webhooks allow external services to be notified when certain events happen. When the specified events happen, we'll send a POST request to each of the URLs you provide. Learn more in our Webhooks Guide"
+msgstr "وب‌هوک‌ها به سرویس‌های خارجی اجازه می‌دهند که هنگام وقوع رویدادهای خاص مطلع شوند. هنگام وقوع رویدادهای مشخص شده، یک درخواست POST به هر یک از URLهای ارائه شده ارسال می‌شود. برای اطلاعات بیشتر به راهنمای وب‌هوک‌ها مراجعه کنید"
+
+#: app/Services/TransStrings.php
+msgid "Import From Trello"
+msgstr "واردات از Trello"
+
+#: app/Services/TransStrings.php
+msgid "Import From Asana"
+msgstr "واردات از Asana"
+
+#: app/Services/TransStrings.php
+msgid "Import From Karasuno Project Manager"
+msgstr "واردات از Karasuno Project Manager"
+
+#: app/Services/TransStrings.php
+msgid "Import From CSV"
+msgstr "واردات از CSV"
+
+#: app/Services/TransStrings.php
+msgid "N/A"
+msgstr "تعریف نشده"
+
+#: app/Services/TransStrings.php
+msgid "Install Fluent Roadmap"
+msgstr "نصب Fluent Roadmap"
+
+#: app/Services/HelperInstaller.php:81 app/Services/HelperInstaller.php:82
+msgid "Karasuno Project Manager"
+msgstr "مدیریت پروژه کاراسونو"
+
+#: app/Services/HelperInstaller.php:93
+msgid "Install Karasuno Project Manager Core Plugin"
+msgstr "نصب افزونه اصلی مدیریت پروژه کاراسونو"
+
+#: app/Services/HelperInstaller.php:95
+msgid "Install FluentCRM & Core Plugin"
+msgstr "نصب افزونه FluentCRM و افزونه اصلی"
+
+#: app/Services/HelperInstaller.php:111
+msgid "Welcome to Karasuno Project Manager"
+msgstr "به مدیریت پروژه کاراسونو خوش آمدید"
+
+#: app/Services/HelperInstaller.php:112
+msgid "Thank you for installing Karasuno Project Manager Pro Plugin. Karasuno Project Manager requires base plugin & FluentCRM to get you started."
+msgstr "از نصب افزونه حرفه‌ای مدیریت پروژه کاراسونو متشکریم. مدیریت پروژه کاراسونو برای شروع به افزونه پایه و FluentCRM نیاز دارد."
+
+#: app/Services/PluginManager/LicenseManager.php:341
+msgid "Click Here to purchase another license"
+msgstr "برای خرید لایسنس دیگر اینجا کلیک کنید"
+
+#: app/Services/PluginManager/Updater.php:316
+msgid "You do not have permission to install plugin updates"
+msgstr "شما اجازه نصب به‌روزرسانی‌های افزونه را ندارید"
+
+#: app/Services/PluginManager/Updater.php:316
+msgid "Error"
+msgstr "خطا"
+
+#: app/Services/RemoteUrlParser.php:69 app/Services/RemoteUrlParser.php:87
+msgid "Invalid URL"
+msgstr "آدرس نامعتبر است"
+
+#: app/Services/RemoteUrlParser.php:128
+msgid "URL not found. Response returned a non-200 status code for this URL."
+msgstr "نشانی اینترنتی پیدا نشد. کد پاسخ وضعیت غیر از 200 را برای این نشانی اینترنتی برگرداند."
+
+#: app/Services/RemoteUrlParser.php:138
+msgid "Unable to retrieve body from response at this URL."
+msgstr "قادر به بازیابی بدنه از پاسخ در این نشانی اینترنتی نیست."
+
+#: app/Views/register_member_form.php:108
+msgid "Quick Registration Form"
+msgstr "فرم ثبت‌نام سریع"
+
+#: app/Views/register_member_form.php:118
+msgid "Email"
+msgstr "ایمیل"
+
+#: app/Views/register_member_form.php:123
+msgid "First Name"
+msgstr "نام"
+
+#: app/Views/register_member_form.php:128
+msgid "Last Name"
+msgstr "نام خانوادگی"
+
+#: app/Views/register_member_form.php:133
+msgid "Password"
+msgstr "رمز عبور"
+
+#: app/Views/register_member_form.php:137
+msgid "Submit"
+msgstr "ارسال"
+
+#: app/Services/PluginManager/LicenseManager.php:42
+msgid "Docs"
+msgstr "مستندات"
+
+#: app/Services/PluginManager/LicenseManager.php:43
+msgid "Help & Support"
+msgstr "راهنما و پشتیبانی"
+
+#: app/Services/PluginManager/LicenseManager.php:44
+msgid "Check Update"
+msgstr "بررسی به‌روزرسانی"
+
+#: app/Services/PluginManager/LicenseManager.php:42
+msgid "View FluentCRM documentation"
+msgstr "مشاهده مستندات FluentCRM"
+
+#: app/Services/PluginManager/LicenseManager.php:43
+msgid "Visit Support"
+msgstr "بازدید از پشتیبانی"
+
+#: app/Services/PluginManager/LicenseManager.php:343
+#, php-format
+msgid "The given license key is not valid. Please verify that your license is correct. You may login to %s and get your valid license key for your purchase."
+msgstr "کلید مجوز ارائه شده معتبر نیست. لطفاً مجوز خود را بررسی کنید. می‌توانید به %s وارد شوید و کلید مجوز معتبر خود را برای خرید خود دریافت کنید."
