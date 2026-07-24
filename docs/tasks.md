@@ -140,6 +140,8 @@
 - [x] Create standard WordPress plugin `readme.txt` in `kpm-plugin/karasuno-project-manager/readme.txt`
 - [x] Run full production build (`npm run build`) for React monorepo assets (`@kpm/admin` and `@kpm/portal`)
 - [x] Sync compiled plugin codebase from `kpm-plugin/karasuno-project-manager` to `C:\wamp64\www\sms\wp-content\plugins\karasuno-project-manager`
+- [x] Add Mandatory Rule 5 to `.agents/AGENTS.md`: Automatic git commit, push, and tag release to `https://github.com/abaharloo4/karasuno-project-manager.git` after every version update
+
 
 
 
